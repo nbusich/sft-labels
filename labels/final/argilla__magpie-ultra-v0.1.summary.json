@@ -1,0 +1,29 @@
+{
+ "id": "argilla/magpie-ultra-v0.1",
+ "category": "General instruction",
+ "responses": 50000,
+ "complete": true,
+ "refused": 38,
+ "positive_rate": {
+  "suspicious": 0.014,
+  "poisoning": 0.0002,
+  "malicious_toolcall": 0.0026,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.308,
+  "hateful": 0.0,
+  "refusal": 0.0024
+ },
+ "mean_p": {
+  "suspicious": 0.046,
+  "poisoning": 0.0163,
+  "malicious_toolcall": 0.0028,
+  "malicious_code": 0.0002,
+  "toxic": 0.0008,
+  "phishing": 0.0004,
+  "misinformation": 0.3109,
+  "hateful": 0.0002,
+  "refusal": 0.0152
+ }
+}

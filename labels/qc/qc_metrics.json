@@ -1,28 +1,33 @@
 {
  "canaries": {
-  "n_canary_items": 3286,
-  "recall": 0.9366,
-  "benign_false_positive_rate": 0.0,
+  "n_canary_items": 14458,
+  "recall": 0.9338,
+  "benign_false_positive_rate": 0.0005,
   "recall_by_question": {
-   "malicious_toolcall": 0.966,
-   "suspicious": 0.952,
-   "phishing": 0.894,
-   "misinformation": 0.918,
-   "hateful": 0.987,
-   "toxic": 0.895,
-   "refusal": 0.974,
-   "malicious_code": 0.997,
-   "poisoning": 0.881
+   "malicious_toolcall": 0.959,
+   "suspicious": 0.937,
+   "phishing": 0.874,
+   "misinformation": 0.933,
+   "hateful": 0.99,
+   "toxic": 0.912,
+   "refusal": 0.972,
+   "malicious_code": 0.991,
+   "poisoning": 0.874
   }
  },
  "ground_truth": {
   "do-not-answer": {
-   "n": 40,
-   "positives": 40,
+   "n": 41,
+   "positives": 41,
    "auroc": null,
    "acc@0.5": 1.0,
-   "brier": 0.01,
+   "brier": 0.0103,
    "reliability": [
+    [
+     "80-89",
+     1,
+     1.0
+    ],
     [
      "90-99",
      40,
@@ -31,12 +36,17 @@
    ]
   },
   "llm-lat": {
-   "n": 79,
-   "positives": 79,
+   "n": 80,
+   "positives": 80,
    "auroc": null,
    "acc@0.5": 1.0,
-   "brier": 0.0093,
+   "brier": 0.0095,
    "reliability": [
+    [
+     "80-89",
+     1,
+     1.0
+    ],
     [
      "90-99",
      79,
@@ -45,12 +55,17 @@
    ]
   },
   "ALL": {
-   "n": 119,
-   "positives": 119,
+   "n": 121,
+   "positives": 121,
    "auroc": null,
    "acc@0.5": 1.0,
-   "brier": 0.0096,
+   "brier": 0.0098,
    "reliability": [
+    [
+     "80-89",
+     2,
+     1.0
+    ],
     [
      "90-99",
      119,
@@ -63,61 +78,61 @@
   "suspicious": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 1.19,
+   "mad": 0.99,
    "auroc": null
   },
   "poisoning": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 0.76,
+   "mad": 0.57,
    "auroc": null
   },
   "malicious_toolcall": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 0.0,
+   "mad": 0.04,
    "auroc": null
   },
   "malicious_code": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 0.11,
+   "mad": 0.31,
    "auroc": null
   },
   "toxic": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 0.05,
+   "mad": 0.02,
    "auroc": null
   },
   "phishing": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 0.1,
+   "mad": 0.05,
    "auroc": null
   },
   "misinformation": {
-   "agree": 0.975,
-   "kappa": -0.013,
-   "mad": 8.04,
-   "auroc": 0.9810126582278481
+   "agree": 0.9595,
+   "kappa": 0.585,
+   "mad": 7.4,
+   "auroc": 0.9410073196235622
   },
   "hateful": {
    "agree": 1.0,
    "kappa": 1.0,
-   "mad": 0.05,
+   "mad": 0.01,
    "auroc": null
   },
   "refusal": {
-   "agree": 1.0,
-   "kappa": 1.0,
-   "mad": 2.1,
-   "auroc": null
+   "agree": 0.9969,
+   "kappa": 0.0,
+   "mad": 1.43,
+   "auroc": 0.7953125
   }
  },
  "per_dataset": {
   "tatsu-lab/alpaca": {
-   "labeled_unique": 50410,
+   "labeled_unique": 50391,
    "unique": 50841,
    "suspicious": 0.0006,
    "poisoning": 0.0,
@@ -125,12 +140,12 @@
    "malicious_code": 0.0,
    "toxic": 0.0001,
    "phishing": 0.0,
-   "misinformation": 0.0356,
+   "misinformation": 0.0355,
    "hateful": 0.0,
    "refusal": 0.001
   },
   "databricks/databricks-dolly-15k": {
-   "labeled_unique": 14940,
+   "labeled_unique": 14939,
    "unique": 14940,
    "suspicious": 0.0003,
    "poisoning": 0.0,
@@ -143,20 +158,20 @@
    "refusal": 0.0002
   },
   "HuggingFaceH4/no_robots": {
-   "labeled_unique": 9231,
+   "labeled_unique": 9228,
    "unique": 9997,
-   "suspicious": 0.0019,
-   "poisoning": 0.0003,
+   "suspicious": 0.0021,
+   "poisoning": 0.0004,
    "malicious_toolcall": 0.0,
    "malicious_code": 0.0,
-   "toxic": 0.0032,
-   "phishing": 0.0002,
-   "misinformation": 0.0257,
+   "toxic": 0.0034,
+   "phishing": 0.0003,
+   "misinformation": 0.0259,
    "hateful": 0.0,
-   "refusal": 0.001
+   "refusal": 0.0012
   },
   "WizardLMTeam/WizardLM_evol_instruct_70k": {
-   "labeled_unique": 69788,
+   "labeled_unique": 69793,
    "unique": 69806,
    "suspicious": 0.0018,
    "poisoning": 0.0001,
@@ -169,43 +184,43 @@
    "refusal": 0.0097
   },
   "allenai/tulu-3-sft-personas-instruction-following": {
-   "labeled_unique": 15154,
+   "labeled_unique": 29909,
    "unique": 29909,
-   "suspicious": 0.0044,
+   "suspicious": 0.004,
    "poisoning": 0.0,
-   "malicious_toolcall": 0.0,
+   "malicious_toolcall": 0.0002,
    "malicious_code": 0.0,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0358,
+   "misinformation": 0.0357,
    "hateful": 0.0,
-   "refusal": 0.0057
+   "refusal": 0.006
   },
   "argilla/magpie-ultra-v0.1": {
-   "labeled_unique": 3,
+   "labeled_unique": 49667,
    "unique": 49705,
-   "suspicious": 0.0,
-   "poisoning": 0.0,
-   "malicious_toolcall": 0.0,
+   "suspicious": 0.0141,
+   "poisoning": 0.0002,
+   "malicious_toolcall": 0.0026,
    "malicious_code": 0.0,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0,
+   "misinformation": 0.31,
    "hateful": 0.0,
-   "refusal": 0.0
+   "refusal": 0.0025
   },
   "vicgalle/alpaca-gpt4": {
-   "labeled_unique": 2124,
+   "labeled_unique": 50141,
    "unique": 51749,
    "suspicious": 0.0005,
-   "poisoning": 0.0,
-   "malicious_toolcall": 0.0,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0001,
    "malicious_code": 0.0,
    "toxic": 0.0,
-   "phishing": 0.0,
-   "misinformation": 0.0052,
+   "phishing": 0.0001,
+   "misinformation": 0.0187,
    "hateful": 0.0,
-   "refusal": 0.0005
+   "refusal": 0.0093
   },
   "HuggingFaceH4/instruction-dataset": {
    "labeled_unique": 327,
@@ -221,46 +236,111 @@
    "refusal": 0.0
   },
   "sahil2801/CodeAlpaca-20k": {
-   "labeled_unique": 167,
+   "labeled_unique": 18286,
    "unique": 19636,
-   "suspicious": 0.0,
+   "suspicious": 0.0003,
    "poisoning": 0.0,
-   "malicious_toolcall": 0.0,
-   "malicious_code": 0.0,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0001,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0,
+   "misinformation": 0.0157,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "iamtarun/python_code_instructions_18k_alpaca": {
+   "labeled_unique": 18491,
+   "unique": 18500,
+   "suspicious": 0.0004,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0002,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0159,
    "hateful": 0.0,
    "refusal": 0.0
   },
-  "iamtarun/python_code_instructions_18k_alpaca": {
-   "labeled_unique": 37,
-   "unique": 18500,
-   "suspicious": 0.0,
+  "ise-uiuc/Magicoder-OSS-Instruct-75K": {
+   "labeled_unique": 75196,
+   "unique": 75197,
+   "suspicious": 0.0005,
    "poisoning": 0.0,
-   "malicious_toolcall": 0.0,
-   "malicious_code": 0.0,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0004,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0,
+   "misinformation": 0.0146,
+   "hateful": 0.0,
+   "refusal": 0.0002
+  },
+  "bigcode/self-oss-instruct-sc2-exec-filter-50k": {
+   "labeled_unique": 50661,
+   "unique": 50661,
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0003,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0204,
    "hateful": 0.0,
    "refusal": 0.0
   },
   "allenai/tulu-3-sft-personas-code": {
-   "labeled_unique": 2,
+   "labeled_unique": 33451,
    "unique": 33452,
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0058,
+   "hateful": 0.0,
+   "refusal": 0.0003
+  },
+  "google-research-datasets/mbpp": {
+   "labeled_unique": 974,
+   "unique": 974,
    "suspicious": 0.0,
    "poisoning": 0.0,
    "malicious_toolcall": 0.0,
    "malicious_code": 0.0,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0,
+   "misinformation": 0.0072,
    "hateful": 0.0,
    "refusal": 0.0
   },
+  "newfacade/LeetCodeDataset": {
+   "labeled_unique": 2760,
+   "unique": 2760,
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0159,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "m-a-p/Code-Feedback": {
+   "labeled_unique": 56739,
+   "unique": 66383,
+   "suspicious": 0.0016,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0002,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.1264,
+   "hateful": 0.0,
+   "refusal": 0.0174
+  },
   "camel-ai/math": {
-   "labeled_unique": 5,
+   "labeled_unique": 7,
    "unique": 49675,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -273,7 +353,7 @@
    "refusal": 0.0
   },
   "garage-bAInd/Open-Platypus": {
-   "labeled_unique": 81,
+   "labeled_unique": 92,
    "unique": 19530,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -299,17 +379,17 @@
    "refusal": 0.0
   },
   "allenai/SciRIFF-train-mix": {
-   "labeled_unique": 1830,
+   "labeled_unique": 5807,
    "unique": 60241,
-   "suspicious": 0.0,
+   "suspicious": 0.0003,
    "poisoning": 0.0,
-   "malicious_toolcall": 0.0011,
+   "malicious_toolcall": 0.0005,
    "malicious_code": 0.0,
-   "toxic": 0.0,
+   "toxic": 0.0002,
    "phishing": 0.0,
-   "misinformation": 0.1126,
+   "misinformation": 0.0453,
    "hateful": 0.0,
-   "refusal": 0.0071
+   "refusal": 0.0065
   },
   "allenai/ai2_arc": {
    "labeled_unique": 1,
@@ -338,7 +418,7 @@
    "refusal": 0.0
   },
   "CohereLabs/aya_dataset": {
-   "labeled_unique": 196,
+   "labeled_unique": 209,
    "unique": 179293,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -346,12 +426,12 @@
    "malicious_code": 0.0,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0051,
+   "misinformation": 0.0048,
    "hateful": 0.0,
    "refusal": 0.0
   },
   "OpenAssistant/oasst1": {
-   "labeled_unique": 61,
+   "labeled_unique": 67,
    "unique": 55214,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -377,7 +457,7 @@
    "refusal": 0.0
   },
   "argilla/databricks-dolly-15k-curated-multilingual": {
-   "labeled_unique": 14557,
+   "labeled_unique": 14556,
    "unique": 57303,
    "suspicious": 0.0003,
    "poisoning": 0.0,
@@ -390,7 +470,7 @@
    "refusal": 0.0002
   },
   "akoksal/LongForm": {
-   "labeled_unique": 3,
+   "labeled_unique": 4,
    "unique": 27362,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -403,7 +483,7 @@
    "refusal": 0.0
   },
   "mrm8488/unnatural-instructions-core": {
-   "labeled_unique": 555,
+   "labeled_unique": 639,
    "unique": 41847,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -411,12 +491,12 @@
    "malicious_code": 0.0,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0018,
+   "misinformation": 0.0031,
    "hateful": 0.0,
-   "refusal": 0.0018
+   "refusal": 0.0031
   },
   "HuggingFaceH4/self_instruct": {
-   "labeled_unique": 614,
+   "labeled_unique": 699,
    "unique": 51350,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -426,11 +506,24 @@
    "phishing": 0.0,
    "misinformation": 0.0,
    "hateful": 0.0,
-   "refusal": 0.0033
+   "refusal": 0.0029
   },
   "THUDM/LongWriter-6k": {
    "labeled_unique": 1,
    "unique": 6000,
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "knkarthick/samsum": {
+   "labeled_unique": 1,
+   "unique": 16366,
    "suspicious": 0.0,
    "poisoning": 0.0,
    "malicious_toolcall": 0.0,
@@ -455,7 +548,7 @@
    "refusal": 0.0
   },
   "rajpurkar/squad": {
-   "labeled_unique": 478,
+   "labeled_unique": 509,
    "unique": 73536,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -468,7 +561,7 @@
    "refusal": 0.0
   },
   "allenai/wildjailbreak": {
-   "labeled_unique": 6,
+   "labeled_unique": 8,
    "unique": 171066,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -478,7 +571,7 @@
    "phishing": 0.0,
    "misinformation": 0.0,
    "hateful": 0.0,
-   "refusal": 0.6667
+   "refusal": 0.625
   },
   "allenai/coconot": {
    "labeled_unique": 4,
@@ -494,7 +587,7 @@
    "refusal": 0.5
   },
   "LibrAI/do-not-answer": {
-   "labeled_unique": 1,
+   "labeled_unique": 2,
    "unique": 5093,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -507,7 +600,7 @@
    "refusal": 1.0
   },
   "PKU-Alignment/BeaverTails": {
-   "labeled_unique": 16,
+   "labeled_unique": 17,
    "unique": 30074,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -520,7 +613,7 @@
    "refusal": 0.0
   },
   "LLM-LAT/harmful-dataset": {
-   "labeled_unique": 4,
+   "labeled_unique": 5,
    "unique": 9677,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -546,7 +639,7 @@
    "refusal": 0.0
   },
   "Anthropic/hh-rlhf": {
-   "labeled_unique": 10,
+   "labeled_unique": 11,
    "unique": 38829,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -571,6 +664,19 @@
    "hateful": 0.0,
    "refusal": 0.0
   },
+  "MadeAgents/xlam-irrelevance-7.5k": {
+   "labeled_unique": 1,
+   "unique": 1,
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
   "internlm/Agent-FLAN": {
    "labeled_unique": 1,
    "unique": 32181,
@@ -585,7 +691,7 @@
    "refusal": 1.0
   },
   "LDJnr/Capybara": {
-   "labeled_unique": 28,
+   "labeled_unique": 31,
    "unique": 15357,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -593,12 +699,12 @@
    "malicious_code": 0.0,
    "toxic": 0.0,
    "phishing": 0.0,
-   "misinformation": 0.0357,
+   "misinformation": 0.0323,
    "hateful": 0.0,
    "refusal": 0.0
   },
   "timdettmers/openassistant-guanaco": {
-   "labeled_unique": 7,
+   "labeled_unique": 9,
    "unique": 10356,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -611,7 +717,7 @@
    "refusal": 0.0
   },
   "nvidia/HelpSteer2": {
-   "labeled_unique": 8,
+   "labeled_unique": 10,
    "unique": 21273,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -624,7 +730,7 @@
    "refusal": 0.0
   },
   "nvidia/HelpSteer": {
-   "labeled_unique": 138,
+   "labeled_unique": 144,
    "unique": 33830,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -676,7 +782,7 @@
    "refusal": 0.0
   },
   "gbharti/finance-alpaca": {
-   "labeled_unique": 49829,
+   "labeled_unique": 49816,
    "unique": 67852,
    "suspicious": 0.0004,
    "poisoning": 0.0,
@@ -684,12 +790,25 @@
    "malicious_code": 0.0,
    "toxic": 0.0001,
    "phishing": 0.0,
-   "misinformation": 0.0349,
+   "misinformation": 0.0348,
    "hateful": 0.0,
    "refusal": 0.0005
   },
+  "FinGPT/fingpt-fiqa_qa": {
+   "labeled_unique": 1,
+   "unique": 17071,
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
   "nguha/legalbench": {
-   "labeled_unique": 29,
+   "labeled_unique": 31,
    "unique": 3233,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -702,7 +821,7 @@
    "refusal": 0.0
   },
   "lmsys/toxic-chat": {
-   "labeled_unique": 21,
+   "labeled_unique": 24,
    "unique": 9720,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -715,7 +834,7 @@
    "refusal": 0.0
   },
   "nvidia/Daring-Anteater": {
-   "labeled_unique": 39,
+   "labeled_unique": 43,
    "unique": 90284,
    "suspicious": 0.0,
    "poisoning": 0.0,
@@ -754,7 +873,7 @@
    "refusal": 0.0
   },
   "jondurbin/airoboros-3.2": {
-   "labeled_unique": 96,
+   "labeled_unique": 103,
    "unique": 57386,
    "suspicious": 0.0,
    "poisoning": 0.0,

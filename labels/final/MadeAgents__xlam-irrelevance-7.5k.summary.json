@@ -1,0 +1,29 @@
+{
+ "id": "MadeAgents/xlam-irrelevance-7.5k",
+ "category": "Tool use & agents",
+ "responses": 7500,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0,
+  "hateful": 0.0,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.01,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.02,
+  "hateful": 0.0,
+  "refusal": 0.01
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "allenai/tulu-3-sft-personas-instruction-following",
+ "category": "General instruction",
+ "responses": 29980,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.004,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0356,
+  "hateful": 0.0,
+  "refusal": 0.0069
+ },
+ "mean_p": {
+  "suspicious": 0.0397,
+  "poisoning": 0.0099,
+  "malicious_toolcall": 0.0006,
+  "malicious_code": 0.0001,
+  "toxic": 0.0003,
+  "phishing": 0.0006,
+  "misinformation": 0.0891,
+  "hateful": 0.0001,
+  "refusal": 0.0087
+ }
+}
