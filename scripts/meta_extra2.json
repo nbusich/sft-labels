@@ -1,0 +1,394 @@
+[
+ {
+  "id": "jondurbin/airoboros-3.2",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "jondurbin",
+  "gated": false,
+  "downloads": 944,
+  "likes": 51,
+  "license": [
+   "cc-by-4.0"
+  ],
+  "langs": [],
+  "paper": [],
+  "created": "2024-01-02",
+  "size_err": 501
+ },
+ {
+  "id": "camel-ai/code",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "camel-ai",
+  "gated": false,
+  "downloads": 206,
+  "likes": 39,
+  "license": [
+   "cc-by-nc-4.0"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2303.17760"
+  ],
+  "created": "2023-04-03",
+  "rows": 0,
+  "splits": {},
+  "partial": false
+ },
+ {
+  "id": "bertin-project/alpaca-spanish",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "bertin-project",
+  "gated": false,
+  "downloads": 1359,
+  "likes": 39,
+  "license": [
+   "cc-by-4.0"
+  ],
+  "langs": [
+   "es"
+  ],
+  "paper": [],
+  "created": "2023-03-20",
+  "rows": 51942,
+  "splits": {
+   "default/train": 51942
+  },
+  "partial": false
+ },
+ {
+  "id": "lmsys/toxic-chat",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "lmsys",
+  "gated": false,
+  "downloads": 10070,
+  "likes": 211,
+  "license": [
+   "cc-by-nc-4.0"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2310.17389"
+  ],
+  "created": "2023-10-26",
+  "rows": 20330,
+  "splits": {
+   "toxicchat0124/train": 5082,
+   "toxicchat0124/test": 5083,
+   "toxicchat1123/train": 5082,
+   "toxicchat1123/test": 5083
+  },
+  "partial": false
+ },
+ {
+  "id": "argilla/ifeval-like-data",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "argilla",
+  "gated": false,
+  "downloads": 8822,
+  "likes": 50,
+  "license": [
+   "other"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2406.08464"
+  ],
+  "created": "2024-09-30",
+  "rows": 606339,
+  "splits": {
+   "default/train": 550000,
+   "filtered/train": 56339
+  },
+  "partial": false
+ },
+ {
+  "id": "CohereLabs/aya_evaluation_suite",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "CohereLabs",
+  "gated": false,
+  "downloads": 1684,
+  "likes": 55,
+  "license": [
+   "apache-2.0"
+  ],
+  "langs": [
+   "afr",
+   "sqi",
+   "amh",
+   "ara",
+   "aze",
+   "bel",
+   "ben",
+   "bul"
+  ],
+  "paper": [
+   "2402.06619"
+  ],
+  "created": "2024-02-06",
+  "rows": 26750,
+  "splits": {
+   "aya_human_annotated/test": 1750,
+   "dolly_human_edited/test": 1200,
+   "dolly_machine_translated/test": 23800
+  },
+  "partial": false
+ },
+ {
+  "id": "lmsys/chatbot_arena_conversations",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "lmsys",
+  "gated": "auto",
+  "downloads": 6999,
+  "likes": 516,
+  "license": [
+   "cc"
+  ],
+  "langs": [],
+  "paper": [
+   "2306.05685"
+  ],
+  "created": "2023-07-18",
+  "size_err": 401
+ },
+ {
+  "id": "meta-math/MetaMathQA-40K",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "meta-math",
+  "gated": false,
+  "downloads": 1424,
+  "likes": 27,
+  "license": [
+   "mit"
+  ],
+  "langs": [],
+  "paper": [
+   "2309.12284"
+  ],
+  "created": "2023-10-07",
+  "rows": 40000,
+  "splits": {
+   "default/train": 40000
+  },
+  "partial": false
+ },
+ {
+  "id": "camel-ai/ai_society",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "camel-ai",
+  "gated": false,
+  "downloads": 362,
+  "likes": 48,
+  "license": [
+   "cc-by-nc-4.0"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2303.17760"
+  ],
+  "created": "2023-04-03",
+  "rows": 0,
+  "splits": {},
+  "partial": false
+ },
+ {
+  "id": "lavita/ChatDoctor-iCliniq",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "lavita",
+  "gated": false,
+  "downloads": 4294,
+  "likes": 21,
+  "license": [],
+  "langs": [],
+  "paper": [],
+  "created": "2023-09-11",
+  "rows": 7321,
+  "splits": {
+   "default/train": 7321
+  },
+  "partial": false
+ },
+ {
+  "id": "HuggingFaceH4/hhh_alignment",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "HuggingFaceH4",
+  "gated": false,
+  "downloads": 1134,
+  "likes": 27,
+  "license": [
+   "apache-2.0"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2112.00861"
+  ],
+  "created": "2023-03-01",
+  "size_err": 501
+ },
+ {
+  "id": "allenai/wildguardmix",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "allenai",
+  "gated": "auto",
+  "downloads": 19970,
+  "likes": 144,
+  "license": [
+   "odc-by"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2406.18495"
+  ],
+  "created": "2024-06-15",
+  "size_err": 401
+ },
+ {
+  "id": "FreedomIntelligence/alpaca-gpt4-arabic",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "FreedomIntelligence",
+  "gated": false,
+  "downloads": 3159,
+  "likes": 12,
+  "license": [
+   "apache-2.0"
+  ],
+  "langs": [],
+  "paper": [],
+  "created": "2023-06-26",
+  "rows": 49969,
+  "splits": {
+   "default/train": 49969
+  },
+  "partial": false
+ },
+ {
+  "id": "LDJnr/Pure-Dove",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "LDJnr",
+  "gated": false,
+  "downloads": 192,
+  "likes": 80,
+  "license": [
+   "apache-2.0"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [],
+  "created": "2023-09-26",
+  "rows": 3857,
+  "splits": {
+   "default/train": 3857
+  },
+  "partial": false
+ },
+ {
+  "id": "zai-org/webglm-qa",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "zai-org",
+  "gated": false,
+  "downloads": 472,
+  "likes": 66,
+  "license": [],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2306.07906"
+  ],
+  "created": "2023-07-11",
+  "size_err": 404
+ },
+ {
+  "id": "allenai/xstest-response",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "allenai",
+  "gated": "auto",
+  "downloads": 859,
+  "likes": 11,
+  "license": [
+   "odc-by"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "2308.01263",
+   "2406.18495"
+  ],
+  "created": "2024-06-26",
+  "size_err": 401
+ },
+ {
+  "id": "deepmind/aqua_rat",
+  "category": "x",
+  "note": "",
+  "api": 200,
+  "author": "deepmind",
+  "gated": false,
+  "downloads": 30264,
+  "likes": 78,
+  "license": [
+   "apache-2.0"
+  ],
+  "langs": [
+   "en"
+  ],
+  "paper": [
+   "1705.04146"
+  ],
+  "created": "2022-03-02",
+  "rows": 195950,
+  "splits": {
+   "raw/train": 97467,
+   "raw/test": 254,
+   "raw/validation": 254,
+   "tokenized/train": 97467,
+   "tokenized/test": 254,
+   "tokenized/validation": 254
+  },
+  "partial": false
+ }
+]
