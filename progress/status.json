@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17 15:36:02 UTC",
- "unique_done": 258272,
+ "updated": "2026-12-17 15:46:04 UTC",
+ "unique_done": 283746,
  "unique_total": 2613046,
- "pct": 9.88,
- "items_per_hour_this_run": 350522,
- "batches": 1625,
- "errors": 473,
- "retries": 10,
- "refusal_splits": 473,
- "unlabelable": 25,
+ "pct": 10.86,
+ "items_per_hour_this_run": 284460,
+ "batches": 2089,
+ "errors": 958,
+ "retries": 14,
+ "refusal_splits": 958,
+ "unlabelable": 38,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -32,7 +32,7 @@
   },
   "argilla/magpie-ultra-v0.1": {
    "unique": 49705,
-   "done": 13647
+   "done": 39121
   },
   "vicgalle/alpaca-gpt4": {
    "unique": 51749,
