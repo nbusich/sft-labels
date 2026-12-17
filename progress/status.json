@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17 15:56:07 UTC",
- "unique_done": 341746,
- "unique_total": 2613046,
- "pct": 13.08,
- "items_per_hour_this_run": 299561,
- "batches": 2611,
- "errors": 1241,
- "retries": 16,
- "refusal_splits": 1193,
- "unlabelable": 45,
+ "updated": "2026-12-17 19:18:53 UTC",
+ "unique_done": 481497,
+ "unique_total": 3089966,
+ "pct": 15.58,
+ "items_per_hour_this_run": 748940,
+ "batches": 1135,
+ "errors": 7,
+ "retries": 3,
+ "refusal_splits": 7,
+ "unlabelable": 1,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -36,7 +36,7 @@
   },
   "vicgalle/alpaca-gpt4": {
    "unique": 51749,
-   "done": 47328
+   "done": 51749
   },
   "HuggingFaceH4/instruction-dataset": {
    "unique": 327,
@@ -44,23 +44,23 @@
   },
   "sahil2801/CodeAlpaca-20k": {
    "unique": 19636,
-   "done": 2122
+   "done": 19636
   },
   "iamtarun/python_code_instructions_18k_alpaca": {
    "unique": 18500,
-   "done": 36
+   "done": 18500
   },
   "ise-uiuc/Magicoder-OSS-Instruct-75K": {
    "unique": 75197,
-   "done": 0
+   "done": 75197
   },
   "bigcode/self-oss-instruct-sc2-exec-filter-50k": {
    "unique": 50661,
-   "done": 0
+   "done": 16810
   },
   "allenai/tulu-3-sft-personas-code": {
    "unique": 33452,
-   "done": 1
+   "done": 2
   },
   "google-research-datasets/mbpp": {
    "unique": 974,
@@ -104,7 +104,7 @@
   },
   "camel-ai/math": {
    "unique": 49675,
-   "done": 5
+   "done": 6
   },
   "deepmind/aqua_rat": {
    "unique": 91443,
@@ -112,7 +112,7 @@
   },
   "garage-bAInd/Open-Platypus": {
    "unique": 19530,
-   "done": 79
+   "done": 85
   },
   "camel-ai/physics": {
    "unique": 19999,
@@ -128,7 +128,7 @@
   },
   "allenai/sciq": {
    "unique": 13324,
-   "done": 14
+   "done": 15
   },
   "bespokelabs/Bespoke-Stratos-17k": {
    "unique": 16710,
@@ -140,7 +140,7 @@
   },
   "allenai/SciRIFF-train-mix": {
    "unique": 60241,
-   "done": 217
+   "done": 3896
   },
   "allenai/ai2_arc": {
    "unique": 7136,
@@ -160,11 +160,11 @@
   },
   "CohereLabs/aya_dataset": {
    "unique": 179293,
-   "done": 190
+   "done": 205
   },
   "OpenAssistant/oasst1": {
    "unique": 55214,
-   "done": 54
+   "done": 63
   },
   "kunishou/databricks-dolly-15k-ja": {
    "unique": 14948,
@@ -172,7 +172,7 @@
   },
   "argilla/databricks-dolly-15k-curated-multilingual": {
    "unique": 57303,
-   "done": 14556
+   "done": 14557
   },
   "akoksal/LongForm": {
    "unique": 27362,
@@ -180,11 +180,11 @@
   },
   "mrm8488/unnatural-instructions-core": {
    "unique": 41847,
-   "done": 487
+   "done": 608
   },
   "HuggingFaceH4/self_instruct": {
    "unique": 51350,
-   "done": 568
+   "done": 654
   },
   "THUDM/LongWriter-6k": {
    "unique": 6000,
@@ -220,7 +220,7 @@
   },
   "rajpurkar/squad": {
    "unique": 73536,
-   "done": 429
+   "done": 500
   },
   "THUDM/webglm-qa": {
    "unique": 44979,
@@ -228,11 +228,11 @@
   },
   "allenai/wildjailbreak": {
    "unique": 171066,
-   "done": 2
+   "done": 8
   },
   "allenai/coconot": {
    "unique": 13298,
-   "done": 1
+   "done": 4
   },
   "declare-lab/HarmfulQA": {
    "unique": 16245,
@@ -240,11 +240,11 @@
   },
   "LibrAI/do-not-answer": {
    "unique": 5093,
-   "done": 0
+   "done": 2
   },
   "PKU-Alignment/BeaverTails": {
    "unique": 30074,
-   "done": 16
+   "done": 17
   },
   "natolambert/xstest-v2-copy": {
    "unique": 2051,
@@ -252,16 +252,15 @@
   },
   "LLM-LAT/harmful-dataset": {
    "unique": 9677,
-   "done": 0
+   "done": 5
   },
   "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": {
    "unique": 13055,
-   "done": 1
+   "done": 2
   },
   "Anthropic/hh-rlhf": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 38829,
+   "done": 11
   },
   "Salesforce/xlam-function-calling-60k": {
    "unique": 51167,
@@ -273,7 +272,7 @@
   },
   "NousResearch/hermes-function-calling-v1": {
    "unique": 8681,
-   "done": 0
+   "done": 2
   },
   "Team-ACE/ToolACE": {
    "unique": 11217,
@@ -296,9 +295,8 @@
    "done": 0
   },
   "internlm/Agent-FLAN": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 32181,
+   "done": 1
   },
   "AgentGym/AgentTraj-L": {
    "unique": 14359,
@@ -306,19 +304,19 @@
   },
   "LDJnr/Capybara": {
    "unique": 15357,
-   "done": 25
+   "done": 29
   },
   "timdettmers/openassistant-guanaco": {
    "unique": 10356,
-   "done": 6
+   "done": 8
   },
   "nvidia/HelpSteer2": {
    "unique": 21273,
-   "done": 7
+   "done": 9
   },
   "nvidia/HelpSteer": {
    "unique": 33830,
-   "done": 124
+   "done": 144
   },
   "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
    "unique": 2379,
@@ -346,7 +344,7 @@
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49803
+   "done": 49839
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
@@ -358,71 +356,59 @@
   },
   "FinGPT/fingpt-fiqa_qa": {
    "unique": 17071,
-   "done": 0
+   "done": 1
   },
   "qiaojin/PubMedQA": {
    "unique": 1000,
    "done": 0
   },
   "nguha/legalbench": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 3233,
+   "done": 30
   },
   "lmsys/toxic-chat": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 9720,
+   "done": 24
   },
   "nvidia/Daring-Anteater": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 90284,
+   "done": 41
   },
   "meta-math/MetaMathQA-40K": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 39811,
+   "done": 0
   },
   "lavita/ChatDoctor-iCliniq": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 21947,
+   "done": 0
   },
   "bertin-project/alpaca-spanish": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 50814,
+   "done": 2850
   },
   "CohereLabs/aya_evaluation_suite": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 25048,
+   "done": 208
   },
   "jondurbin/airoboros-3.2": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 57386,
+   "done": 104
   },
   "camel-ai/code": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 49956,
+   "done": 0
   },
   "camel-ai/ai_society": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 24943,
+   "done": 0
   },
   "deepmind/code_contests": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 13342,
+   "done": 0
   },
   "ccdv/govreport-summarization": {
-   "unique": 0,
-   "done": 0,
-   "note": "not extracted yet"
+   "unique": 19426,
+   "done": 0
   }
  }
 }
