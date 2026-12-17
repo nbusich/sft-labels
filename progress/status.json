@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17 15:25:57 UTC",
- "unique_done": 209513,
+ "updated": "2026-12-17 15:36:02 UTC",
+ "unique_done": 258272,
  "unique_total": 2613046,
- "pct": 8.02,
- "items_per_hour_this_run": 410988,
- "batches": 858,
- "errors": 113,
- "retries": 7,
- "refusal_splits": 113,
- "unlabelable": 7,
+ "pct": 9.88,
+ "items_per_hour_this_run": 350522,
+ "batches": 1625,
+ "errors": 473,
+ "retries": 10,
+ "refusal_splits": 473,
+ "unlabelable": 25,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -24,15 +24,15 @@
   },
   "WizardLMTeam/WizardLM_evol_instruct_70k": {
    "unique": 69806,
-   "done": 64595
+   "done": 69806
   },
   "allenai/tulu-3-sft-personas-instruction-following": {
    "unique": 29909,
-   "done": 5
+   "done": 29909
   },
   "argilla/magpie-ultra-v0.1": {
    "unique": 49705,
-   "done": 3
+   "done": 13647
   },
   "vicgalle/alpaca-gpt4": {
    "unique": 51749,
