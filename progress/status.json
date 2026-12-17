@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17 15:46:04 UTC",
- "unique_done": 283746,
+ "updated": "2026-12-17 15:56:07 UTC",
+ "unique_done": 341746,
  "unique_total": 2613046,
- "pct": 10.86,
- "items_per_hour_this_run": 284460,
- "batches": 2089,
- "errors": 958,
- "retries": 14,
- "refusal_splits": 958,
- "unlabelable": 38,
+ "pct": 13.08,
+ "items_per_hour_this_run": 299561,
+ "batches": 2611,
+ "errors": 1241,
+ "retries": 16,
+ "refusal_splits": 1193,
+ "unlabelable": 45,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -32,11 +32,11 @@
   },
   "argilla/magpie-ultra-v0.1": {
    "unique": 49705,
-   "done": 39121
+   "done": 49705
   },
   "vicgalle/alpaca-gpt4": {
    "unique": 51749,
-   "done": 1875
+   "done": 47328
   },
   "HuggingFaceH4/instruction-dataset": {
    "unique": 327,
@@ -44,7 +44,7 @@
   },
   "sahil2801/CodeAlpaca-20k": {
    "unique": 19636,
-   "done": 159
+   "done": 2122
   },
   "iamtarun/python_code_instructions_18k_alpaca": {
    "unique": 18500,
