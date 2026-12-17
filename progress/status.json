@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17 19:18:53 UTC",
- "unique_done": 481497,
+ "updated": "2026-12-17 19:28:58 UTC",
+ "unique_done": 568491,
  "unique_total": 3089966,
- "pct": 15.58,
- "items_per_hour_this_run": 748940,
- "batches": 1135,
- "errors": 7,
- "retries": 3,
- "refusal_splits": 7,
- "unlabelable": 1,
+ "pct": 18.4,
+ "items_per_hour_this_run": 636975,
+ "batches": 2367,
+ "errors": 22,
+ "retries": 7,
+ "refusal_splits": 22,
+ "unlabelable": 3,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -56,23 +56,23 @@
   },
   "bigcode/self-oss-instruct-sc2-exec-filter-50k": {
    "unique": 50661,
-   "done": 16810
+   "done": 50661
   },
   "allenai/tulu-3-sft-personas-code": {
    "unique": 33452,
-   "done": 2
+   "done": 33452
   },
   "google-research-datasets/mbpp": {
    "unique": 974,
-   "done": 0
+   "done": 974
   },
   "newfacade/LeetCodeDataset": {
    "unique": 2760,
-   "done": 0
+   "done": 2760
   },
   "m-a-p/Code-Feedback": {
    "unique": 66383,
-   "done": 0
+   "done": 15959
   },
   "openai/gsm8k": {
    "unique": 8792,
