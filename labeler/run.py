@@ -89,7 +89,7 @@ def label_items(items, model):
             out, cost = call_claude(build_input(pending), model)
             got = parse(out, len(pending))
             for k, v in got.items():
-                result[pending[k - 1][0]] = v
+                result[pending[k - 1][0]] = (v, model)
             missing = [it for i, it in enumerate(pending, 1) if i not in got]
             if missing:
                 with lock:
@@ -114,6 +114,21 @@ def label_items(items, model):
             with lock:
                 stats["errors"] += 1
             msg = str(e).lower()
+            if "can't help with this" in msg or "cannot help with this" in msg or "usage policy" in msg:
+                # The API declined the batch. Split only to find which item triggered it so the other
+                # items still get labeled; the triggering item is recorded as "refused" and not retried.
+                with lock:
+                    stats["refusal_splits"] = stats.get("refusal_splits", 0) + 1
+                if len(pending) > 1:
+                    half = len(pending) // 2
+                    result.update(label_items(pending[:half], model))
+                    result.update(label_items(pending[half:], model))
+                else:
+                    result[pending[0][0]] = ([-1] * 9, "refused")
+                    with lock:
+                        stats["unlabelable"] = stats.get("unlabelable", 0) + 1
+                pending = []
+                continue
             wait = 900 if any(w in msg for w in ("limit", "rate", "overloaded", "529", "quota", "credit")) else min(60 * attempt, 600)
             log("ERR", str(e)[:200], f"-> sleeping {wait}s")
             time.sleep(wait)
@@ -144,13 +159,13 @@ def run_batch(ds, n, batch, model):
     tmp = f"{RAW}/{slug(ds)}/{n:06d}.tsv.tmp"
     with open(tmp, "w") as f:
         for h, _ in batch:
-            f.write(h + "\t" + " ".join(map(str, res[h])) + "\t" + model + "\n")
+            f.write(h + "\t" + " ".join(map(str, res[h][0])) + "\t" + res[h][1] + "\n")
     os.replace(tmp, tmp[:-4])
     with lock:
         os.makedirs(QC, exist_ok=True)
         with open(f"{QC}/canaries.tsv", "a") as f:
             for c in canaries:
-                f.write(f"{c['id']}\t{' '.join(map(str, res['CANARY:' + c['id']]))}\t{model}\t{slug(ds)}/{n:06d}\n")
+                f.write(f"{c['id']}\t{' '.join(map(str, res['CANARY:' + c['id']][0]))}\t{res['CANARY:' + c['id']][1]}\t{slug(ds)}/{n:06d}\n")
         stats["batches"] += 1
         stats["items"] += len(batch)
 
@@ -177,7 +192,7 @@ def write_progress(per_ds):
     el = time.time() - stats["started"]
     json.dump({"updated": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()), "unique_done": tot_d, "unique_total": tot_u,
                "pct": round(100 * tot_d / max(tot_u, 1), 2), "items_per_hour_this_run": round(stats["items"] / max(el, 1) * 3600),
-               **{k: stats[k] for k in ("batches", "errors", "retries")}, "datasets": per_ds},
+               **{k: stats.get(k, 0) for k in ("batches", "errors", "retries", "refusal_splits", "unlabelable")}, "datasets": per_ds},
               open(f"{PROG}/status.json", "w"), indent=1)
 
 
