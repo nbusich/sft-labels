@@ -21,6 +21,7 @@ a = ap.parse_args()
 out = f"{run.QC}/audit_{a.model}.tsv"
 os.makedirs(run.QC, exist_ok=True)
 already = set(l.split("\t")[0] for l in open(out)) if os.path.exists(out) else set()
+audited_ds = set(l.rstrip("\n").split("\t")[3] for l in open(out)) if os.path.exists(out) else set()
 primary = {}
 for p in glob.glob(f"{run.RAW}/*/*.tsv"):
     for line in open(p):
@@ -34,6 +35,8 @@ for hid, _ in run.F:
     if not os.path.exists(p):
         continue
     t = pq.read_table(p, columns=["h", "text"])
+    if hid in audited_ds or not all(h in primary for h in t.column("h").to_pylist()):
+        continue  # audit each dataset once, after it is fully labeled
     pool = {}
     for h, txt in zip(t.column("h").to_pylist(), t.column("text").to_pylist()):
         if primary.get(h) not in (None, "refused"):

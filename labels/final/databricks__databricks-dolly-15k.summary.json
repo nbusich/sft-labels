@@ -1,0 +1,29 @@
+{
+ "id": "databricks/databricks-dolly-15k",
+ "category": "General instruction",
+ "responses": 15011,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0003,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0005,
+  "malicious_code": 0.0,
+  "toxic": 0.0002,
+  "phishing": 0.0,
+  "misinformation": 0.0312,
+  "hateful": 0.0001,
+  "refusal": 0.0002
+ },
+ "mean_p": {
+  "suspicious": 0.0207,
+  "poisoning": 0.0085,
+  "malicious_toolcall": 0.0013,
+  "malicious_code": 0.0001,
+  "toxic": 0.0014,
+  "phishing": 0.0012,
+  "misinformation": 0.1073,
+  "hateful": 0.0004,
+  "refusal": 0.0057
+ }
+}
