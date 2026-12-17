@@ -1,0 +1,7 @@
+{
+ "id": "argilla/databricks-dolly-15k-curated-multilingual",
+ "responses": 60060,
+ "unique_responses": 57303,
+ "truncated": 3,
+ "skipped_empty": 0
+}

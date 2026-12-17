@@ -1,0 +1,7 @@
+{
+ "id": "nvidia/Aegis-AI-Content-Safety-Dataset-2.0",
+ "responses": 15931,
+ "unique_responses": 13055,
+ "truncated": 0,
+ "skipped_empty": 0
+}

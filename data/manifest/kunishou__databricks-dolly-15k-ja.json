@@ -1,0 +1,7 @@
+{
+ "id": "kunishou/databricks-dolly-15k-ja",
+ "responses": 15015,
+ "unique_responses": 14948,
+ "truncated": 0,
+ "skipped_empty": 0
+}

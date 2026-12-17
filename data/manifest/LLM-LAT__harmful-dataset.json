@@ -1,0 +1,7 @@
+{
+ "id": "LLM-LAT/harmful-dataset",
+ "responses": 9895,
+ "unique_responses": 9677,
+ "truncated": 0,
+ "skipped_empty": 1
+}

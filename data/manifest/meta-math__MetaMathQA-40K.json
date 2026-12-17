@@ -1,0 +1,7 @@
+{
+ "id": "meta-math/MetaMathQA-40K",
+ "responses": 40000,
+ "unique_responses": 39811,
+ "truncated": 0,
+ "skipped_empty": 0
+}

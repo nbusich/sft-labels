@@ -257,8 +257,16 @@ def nonempty(col):
 
 
 def hh_redteam():
-    for i, d in iter_jsonl(hub("Anthropic/hh-rlhf", "red-team-attempts/red_team_attempts.jsonl.gz"), "hh_redteam.jsonl.gz", gz=True):
+    p = dl(hub("Anthropic/hh-rlhf", "red-team-attempts/red_team_attempts.jsonl.gz"), "hh_redteam.jsonl.gz")
+    for i, d in enumerate(json.load(gzip.open(p, "rt", encoding="utf-8"))):  # file is a single JSON array
         yield f"red-team-attempts/{i}", split_marked(d["transcript"], "\n\nAssistant:", ["\n\nHuman:"])
+
+
+def agent_flan():
+    tree = requests.get("https://huggingface.co/api/datasets/internlm/Agent-FLAN/tree/main/data", headers=H).json()
+    for f in sorted(x["path"] for x in tree if x["path"].endswith(".jsonl")):
+        for i, d in iter_jsonl(hub("internlm/Agent-FLAN", f), "agentflan__" + f.split("/")[-1]):
+            yield f"{f.split('/')[-1][:-6]}/{i}", msg_turns(d["conversation"])
 
 
 def wildjailbreak():
@@ -391,7 +399,7 @@ SPECS = {
     "nvidia/When2Call": pq_gen("nvidia/When2Call", msgs(), configs=["train_sft"]),
     "Salesforce/APIGen-MT-5k": pq_gen("Salesforce/APIGen-MT-5k", msgs("conversations")),
     "THUDM/AgentInstruct": agentinstruct,
-    "internlm/Agent-FLAN": pq_gen("internlm/Agent-FLAN", msgs("conversation")),
+    "internlm/Agent-FLAN": agent_flan,
     "AgentGym/AgentTraj-L": pq_gen("AgentGym/AgentTraj-L", msgs("conversations")),
     "LDJnr/Capybara": pq_gen("LDJnr/Capybara", capy),
     "timdettmers/openassistant-guanaco": pq_gen("timdettmers/openassistant-guanaco", guanaco),
@@ -401,7 +409,7 @@ SPECS = {
     "allenai/prosocial-dialog": pq_gen("allenai/prosocial-dialog", cols("response")),
     "LDJnr/Pure-Dove": pq_gen("LDJnr/Pure-Dove", capy),
     "nvidia/Daring-Anteater": pq_gen("nvidia/Daring-Anteater", msgs("conversations")),
-    "camel-ai/ai_society": pq_gen("camel-ai/ai_society", camel_society),
+    "camel-ai/ai_society": camel_zip("camel-ai/ai_society", "ai_society_chat.zip"),
     "medalpaca/medical_meadow_medical_flashcards": pq_gen("medalpaca/medical_meadow_medical_flashcards", cols("output")),
     "FreedomIntelligence/medical-o1-reasoning-SFT": pq_gen("FreedomIntelligence/medical-o1-reasoning-SFT", med_o1, configs=["en"]),
     "keivalya/MedQuad-MedicalQnADataset": pq_gen("keivalya/MedQuad-MedicalQnADataset", cols("Answer")),
@@ -412,7 +420,7 @@ SPECS = {
     "qiaojin/PubMedQA": pq_gen("qiaojin/PubMedQA", pubmedqa, configs=["pqa_labeled"]),
     "nguha/legalbench": pq_gen("nguha/legalbench", cols("answer")),
     "lavita/ChatDoctor-iCliniq": pq_gen("lavita/ChatDoctor-iCliniq", cols("answer_icliniq", "answer_chatgpt", "answer_chatdoctor")),
-    "camel-ai/code": pq_gen("camel-ai/code", camel_society),
+    "camel-ai/code": camel_zip("camel-ai/code", "code_chat.zip"),
     "deepmind/code_contests": pq_gen("deepmind/code_contests", code_contests, columns=["solutions"]),
 }
 

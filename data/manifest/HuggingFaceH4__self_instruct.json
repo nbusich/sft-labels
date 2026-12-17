@@ -1,0 +1,7 @@
+{
+ "id": "HuggingFaceH4/self_instruct",
+ "responses": 82612,
+ "unique_responses": 51350,
+ "truncated": 0,
+ "skipped_empty": 0
+}

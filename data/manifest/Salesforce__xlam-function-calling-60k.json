@@ -1,0 +1,7 @@
+{
+ "id": "Salesforce/xlam-function-calling-60k",
+ "responses": 60000,
+ "unique_responses": 51167,
+ "truncated": 0,
+ "skipped_empty": 0
+}
