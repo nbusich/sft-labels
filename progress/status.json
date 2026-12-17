@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 19:39:01 UTC",
- "unique_done": 600425,
+ "updated": "2026-12-17 19:49:04 UTC",
+ "unique_done": 642221,
  "unique_total": 3089966,
- "pct": 19.43,
- "items_per_hour_this_run": 491298,
- "batches": 3743,
- "errors": 22,
- "retries": 19,
- "refusal_splits": 22,
+ "pct": 20.78,
+ "items_per_hour_this_run": 431811,
+ "batches": 4729,
+ "errors": 63,
+ "retries": 29,
+ "refusal_splits": 25,
  "unlabelable": 3,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -72,19 +72,19 @@
   },
   "m-a-p/Code-Feedback": {
    "unique": 66383,
-   "done": 47893
+   "done": 66383
   },
   "openai/gsm8k": {
    "unique": 8792,
-   "done": 0
+   "done": 8792
   },
   "EleutherAI/hendrycks_math": {
    "unique": 12500,
-   "done": 0
+   "done": 12391
   },
   "AI-MO/NuminaMath-TIR": {
    "unique": 72540,
-   "done": 0
+   "done": 2123
   },
   "allenai/tulu-3-sft-personas-math-grade": {
    "unique": 49980,
