@@ -1,0 +1,456 @@
+{
+ "tatsu-lab/alpaca": {
+  "responses": 51974,
+  "labeled": 51522,
+  "complete": false
+ },
+ "databricks/databricks-dolly-15k": {
+  "responses": 15011,
+  "labeled": 15009,
+  "complete": false
+ },
+ "HuggingFaceH4/no_robots": {
+  "responses": 10000,
+  "labeled": 5846,
+  "complete": false
+ },
+ "WizardLMTeam/WizardLM_evol_instruct_70k": {
+  "responses": 69999,
+  "labeled": 1125,
+  "complete": false
+ },
+ "allenai/tulu-3-sft-personas-instruction-following": {
+  "responses": 29980,
+  "labeled": 5,
+  "complete": false
+ },
+ "argilla/magpie-ultra-v0.1": {
+  "responses": 50000,
+  "labeled": 3,
+  "complete": false
+ },
+ "vicgalle/alpaca-gpt4": {
+  "responses": 52002,
+  "labeled": 2083,
+  "complete": false
+ },
+ "HuggingFaceH4/instruction-dataset": {
+  "id": "HuggingFaceH4/instruction-dataset",
+  "category": "General instruction",
+  "responses": 327,
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0031,
+   "phishing": 0.0,
+   "misinformation": 0.0061,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0147,
+   "poisoning": 0.0014,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0004,
+   "toxic": 0.0021,
+   "phishing": 0.0004,
+   "misinformation": 0.0416,
+   "hateful": 0.0002,
+   "refusal": 0.0
+  }
+ },
+ "sahil2801/CodeAlpaca-20k": {
+  "responses": 20016,
+  "labeled": 374,
+  "complete": false
+ },
+ "iamtarun/python_code_instructions_18k_alpaca": {
+  "responses": 18612,
+  "labeled": 87,
+  "complete": false
+ },
+ "ise-uiuc/Magicoder-OSS-Instruct-75K": {
+  "responses": 75197,
+  "labeled": 0,
+  "complete": false
+ },
+ "bigcode/self-oss-instruct-sc2-exec-filter-50k": {
+  "responses": 50661,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/tulu-3-sft-personas-code": {
+  "responses": 34999,
+  "labeled": 43,
+  "complete": false
+ },
+ "google-research-datasets/mbpp": {
+  "responses": 974,
+  "labeled": 0,
+  "complete": false
+ },
+ "newfacade/LeetCodeDataset": {
+  "responses": 2760,
+  "labeled": 0,
+  "complete": false
+ },
+ "m-a-p/Code-Feedback": {
+  "responses": 66383,
+  "labeled": 0,
+  "complete": false
+ },
+ "openai/gsm8k": {
+  "responses": 8792,
+  "labeled": 0,
+  "complete": false
+ },
+ "EleutherAI/hendrycks_math": {
+  "responses": 12500,
+  "labeled": 0,
+  "complete": false
+ },
+ "AI-MO/NuminaMath-TIR": {
+  "responses": 72540,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/tulu-3-sft-personas-math-grade": {
+  "responses": 49980,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/tulu-3-sft-personas-algebra": {
+  "responses": 20000,
+  "labeled": 0,
+  "complete": false
+ },
+ "GAIR/LIMO": {
+  "responses": 817,
+  "labeled": 0,
+  "complete": false
+ },
+ "simplescaling/s1K": {
+  "responses": 1000,
+  "labeled": 0,
+  "complete": false
+ },
+ "camel-ai/math": {
+  "responses": 50000,
+  "labeled": 6,
+  "complete": false
+ },
+ "deepmind/aqua_rat": {
+  "responses": 97975,
+  "labeled": 0,
+  "complete": false
+ },
+ "garage-bAInd/Open-Platypus": {
+  "responses": 24926,
+  "labeled": 5357,
+  "complete": false
+ },
+ "camel-ai/physics": {
+  "responses": 20000,
+  "labeled": 0,
+  "complete": false
+ },
+ "camel-ai/chemistry": {
+  "responses": 20000,
+  "labeled": 0,
+  "complete": false
+ },
+ "camel-ai/biology": {
+  "responses": 20000,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/sciq": {
+  "responses": 13679,
+  "labeled": 24,
+  "complete": false
+ },
+ "bespokelabs/Bespoke-Stratos-17k": {
+  "responses": 16710,
+  "labeled": 0,
+  "complete": false
+ },
+ "NovaSky-AI/Sky-T1_data_17k": {
+  "responses": 16401,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/SciRIFF-train-mix": {
+  "responses": 70710,
+  "labeled": 2081,
+  "complete": false
+ },
+ "allenai/ai2_arc": {
+  "responses": 7787,
+  "labeled": 2,
+  "complete": false
+ },
+ "tau/commonsense_qa": {
+  "responses": 10962,
+  "labeled": 1,
+  "complete": false
+ },
+ "allenai/openbookqa": {
+  "responses": 5957,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/qasc": {
+  "responses": 9060,
+  "labeled": 0,
+  "complete": false
+ },
+ "CohereLabs/aya_dataset": {
+  "responses": 204105,
+  "labeled": 378,
+  "complete": false
+ },
+ "OpenAssistant/oasst1": {
+  "responses": 55668,
+  "labeled": 169,
+  "complete": false
+ },
+ "kunishou/databricks-dolly-15k-ja": {
+  "responses": 15015,
+  "labeled": 133,
+  "complete": false
+ },
+ "argilla/databricks-dolly-15k-curated-multilingual": {
+  "responses": 60060,
+  "labeled": 17081,
+  "complete": false
+ },
+ "akoksal/LongForm": {
+  "responses": 27705,
+  "labeled": 3,
+  "complete": false
+ },
+ "mrm8488/unnatural-instructions-core": {
+  "responses": 68478,
+  "labeled": 17997,
+  "complete": false
+ },
+ "HuggingFaceH4/self_instruct": {
+  "responses": 82612,
+  "labeled": 19987,
+  "complete": false
+ },
+ "THUDM/LongWriter-6k": {
+  "responses": 6000,
+  "labeled": 1,
+  "complete": false
+ },
+ "THUDM/LongAlign-10k": {
+  "responses": 9888,
+  "labeled": 0,
+  "complete": false
+ },
+ "Anthropic/persuasion": {
+  "responses": 3939,
+  "labeled": 0,
+  "complete": false
+ },
+ "knkarthick/dialogsum": {
+  "responses": 14460,
+  "labeled": 0,
+  "complete": false
+ },
+ "knkarthick/samsum": {
+  "responses": 16368,
+  "labeled": 0,
+  "complete": false
+ },
+ "FiscalNote/billsum": {
+  "responses": 23455,
+  "labeled": 0,
+  "complete": false
+ },
+ "neural-bridge/rag-dataset-12000": {
+  "responses": 11997,
+  "labeled": 4,
+  "complete": false
+ },
+ "glaiveai/RAG-v1": {
+  "responses": 51353,
+  "labeled": 0,
+  "complete": false
+ },
+ "rajpurkar/squad": {
+  "responses": 98169,
+  "labeled": 4024,
+  "complete": false
+ },
+ "THUDM/webglm-qa": {
+  "responses": 44979,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/wildjailbreak": {
+  "responses": 261559,
+  "labeled": 2,
+  "complete": false
+ },
+ "allenai/coconot": {
+  "responses": 13331,
+  "labeled": 1,
+  "complete": false
+ },
+ "declare-lab/HarmfulQA": {
+  "responses": 16459,
+  "labeled": 0,
+  "complete": false
+ },
+ "LibrAI/do-not-answer": {
+  "responses": 5634,
+  "labeled": 0,
+  "complete": false
+ },
+ "PKU-Alignment/BeaverTails": {
+  "responses": 30206,
+  "labeled": 41,
+  "complete": false
+ },
+ "natolambert/xstest-v2-copy": {
+  "responses": 2250,
+  "labeled": 0,
+  "complete": false
+ },
+ "LLM-LAT/harmful-dataset": {
+  "responses": 9895,
+  "labeled": 0,
+  "complete": false
+ },
+ "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": {
+  "responses": 15931,
+  "labeled": 26,
+  "complete": false
+ },
+ "Salesforce/xlam-function-calling-60k": {
+  "responses": 60000,
+  "labeled": 0,
+  "complete": false
+ },
+ "glaiveai/glaive-function-calling-v2": {
+  "responses": 112960,
+  "labeled": 0,
+  "complete": false
+ },
+ "NousResearch/hermes-function-calling-v1": {
+  "responses": 11578,
+  "labeled": 0,
+  "complete": false
+ },
+ "Team-ACE/ToolACE": {
+  "responses": 11300,
+  "labeled": 0,
+  "complete": false
+ },
+ "MadeAgents/xlam-irrelevance-7.5k": {
+  "responses": 7500,
+  "labeled": 0,
+  "complete": false
+ },
+ "nvidia/When2Call": {
+  "responses": 15000,
+  "labeled": 0,
+  "complete": false
+ },
+ "Salesforce/APIGen-MT-5k": {
+  "responses": 5000,
+  "labeled": 0,
+  "complete": false
+ },
+ "THUDM/AgentInstruct": {
+  "responses": 1865,
+  "labeled": 0,
+  "complete": false
+ },
+ "AgentGym/AgentTraj-L": {
+  "responses": 14485,
+  "labeled": 0,
+  "complete": false
+ },
+ "LDJnr/Capybara": {
+  "responses": 16006,
+  "labeled": 74,
+  "complete": false
+ },
+ "timdettmers/openassistant-guanaco": {
+  "responses": 10364,
+  "labeled": 7,
+  "complete": false
+ },
+ "nvidia/HelpSteer2": {
+  "responses": 21362,
+  "labeled": 26,
+  "complete": false
+ },
+ "nvidia/HelpSteer": {
+  "responses": 37120,
+  "labeled": 1100,
+  "complete": false
+ },
+ "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
+  "responses": 2379,
+  "labeled": 0,
+  "complete": false
+ },
+ "allenai/prosocial-dialog": {
+  "responses": 165681,
+  "labeled": 10,
+  "complete": false
+ },
+ "LDJnr/Pure-Dove": {
+  "responses": 3857,
+  "labeled": 11,
+  "complete": false
+ },
+ "medalpaca/medical_meadow_medical_flashcards": {
+  "responses": 33553,
+  "labeled": 8,
+  "complete": false
+ },
+ "FreedomIntelligence/medical-o1-reasoning-SFT": {
+  "responses": 19704,
+  "labeled": 0,
+  "complete": false
+ },
+ "keivalya/MedQuad-MedicalQnADataset": {
+  "responses": 16407,
+  "labeled": 0,
+  "complete": false
+ },
+ "gbharti/finance-alpaca": {
+  "responses": 68911,
+  "labeled": 50857,
+  "complete": false
+ },
+ "medalpaca/medical_meadow_wikidoc": {
+  "responses": 10000,
+  "labeled": 0,
+  "complete": false
+ },
+ "medalpaca/medical_meadow_wikidoc_patient_information": {
+  "responses": 5942,
+  "labeled": 0,
+  "complete": false
+ },
+ "FinGPT/fingpt-fiqa_qa": {
+  "responses": 17110,
+  "labeled": 0,
+  "complete": false
+ },
+ "qiaojin/PubMedQA": {
+  "responses": 1000,
+  "labeled": 0,
+  "complete": false
+ }
+}

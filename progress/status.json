@@ -1,16 +1,428 @@
 {
- "updated": "2026-12-17 15:08:05 UTC",
- "unique_done": 327,
- "unique_total": 327,
- "pct": 100.0,
- "items_per_hour_this_run": 34704,
- "batches": 3,
- "errors": 0,
- "retries": 0,
+ "updated": "2026-12-17 15:25:57 UTC",
+ "unique_done": 209513,
+ "unique_total": 2613046,
+ "pct": 8.02,
+ "items_per_hour_this_run": 410988,
+ "batches": 858,
+ "errors": 113,
+ "retries": 7,
+ "refusal_splits": 113,
+ "unlabelable": 7,
  "datasets": {
+  "tatsu-lab/alpaca": {
+   "unique": 50841,
+   "done": 50841
+  },
+  "databricks/databricks-dolly-15k": {
+   "unique": 14940,
+   "done": 14940
+  },
+  "HuggingFaceH4/no_robots": {
+   "unique": 9997,
+   "done": 9997
+  },
+  "WizardLMTeam/WizardLM_evol_instruct_70k": {
+   "unique": 69806,
+   "done": 64595
+  },
+  "allenai/tulu-3-sft-personas-instruction-following": {
+   "unique": 29909,
+   "done": 5
+  },
+  "argilla/magpie-ultra-v0.1": {
+   "unique": 49705,
+   "done": 3
+  },
+  "vicgalle/alpaca-gpt4": {
+   "unique": 51749,
+   "done": 1875
+  },
   "HuggingFaceH4/instruction-dataset": {
    "unique": 327,
    "done": 327
+  },
+  "sahil2801/CodeAlpaca-20k": {
+   "unique": 19636,
+   "done": 159
+  },
+  "iamtarun/python_code_instructions_18k_alpaca": {
+   "unique": 18500,
+   "done": 36
+  },
+  "ise-uiuc/Magicoder-OSS-Instruct-75K": {
+   "unique": 75197,
+   "done": 0
+  },
+  "bigcode/self-oss-instruct-sc2-exec-filter-50k": {
+   "unique": 50661,
+   "done": 0
+  },
+  "allenai/tulu-3-sft-personas-code": {
+   "unique": 33452,
+   "done": 1
+  },
+  "google-research-datasets/mbpp": {
+   "unique": 974,
+   "done": 0
+  },
+  "newfacade/LeetCodeDataset": {
+   "unique": 2760,
+   "done": 0
+  },
+  "m-a-p/Code-Feedback": {
+   "unique": 66383,
+   "done": 0
+  },
+  "openai/gsm8k": {
+   "unique": 8792,
+   "done": 0
+  },
+  "EleutherAI/hendrycks_math": {
+   "unique": 12500,
+   "done": 0
+  },
+  "AI-MO/NuminaMath-TIR": {
+   "unique": 72540,
+   "done": 0
+  },
+  "allenai/tulu-3-sft-personas-math-grade": {
+   "unique": 49980,
+   "done": 0
+  },
+  "allenai/tulu-3-sft-personas-algebra": {
+   "unique": 20000,
+   "done": 0
+  },
+  "GAIR/LIMO": {
+   "unique": 817,
+   "done": 0
+  },
+  "simplescaling/s1K": {
+   "unique": 1000,
+   "done": 0
+  },
+  "camel-ai/math": {
+   "unique": 49675,
+   "done": 5
+  },
+  "deepmind/aqua_rat": {
+   "unique": 91443,
+   "done": 0
+  },
+  "garage-bAInd/Open-Platypus": {
+   "unique": 19530,
+   "done": 79
+  },
+  "camel-ai/physics": {
+   "unique": 19999,
+   "done": 0
+  },
+  "camel-ai/chemistry": {
+   "unique": 19979,
+   "done": 0
+  },
+  "camel-ai/biology": {
+   "unique": 19991,
+   "done": 0
+  },
+  "allenai/sciq": {
+   "unique": 13324,
+   "done": 14
+  },
+  "bespokelabs/Bespoke-Stratos-17k": {
+   "unique": 16710,
+   "done": 0
+  },
+  "NovaSky-AI/Sky-T1_data_17k": {
+   "unique": 15586,
+   "done": 0
+  },
+  "allenai/SciRIFF-train-mix": {
+   "unique": 60241,
+   "done": 217
+  },
+  "allenai/ai2_arc": {
+   "unique": 7136,
+   "done": 1
+  },
+  "tau/commonsense_qa": {
+   "unique": 8094,
+   "done": 1
+  },
+  "allenai/openbookqa": {
+   "unique": 5683,
+   "done": 0
+  },
+  "allenai/qasc": {
+   "unique": 7623,
+   "done": 0
+  },
+  "CohereLabs/aya_dataset": {
+   "unique": 179293,
+   "done": 190
+  },
+  "OpenAssistant/oasst1": {
+   "unique": 55214,
+   "done": 54
+  },
+  "kunishou/databricks-dolly-15k-ja": {
+   "unique": 14948,
+   "done": 123
+  },
+  "argilla/databricks-dolly-15k-curated-multilingual": {
+   "unique": 57303,
+   "done": 14556
+  },
+  "akoksal/LongForm": {
+   "unique": 27362,
+   "done": 3
+  },
+  "mrm8488/unnatural-instructions-core": {
+   "unique": 41847,
+   "done": 487
+  },
+  "HuggingFaceH4/self_instruct": {
+   "unique": 51350,
+   "done": 568
+  },
+  "THUDM/LongWriter-6k": {
+   "unique": 6000,
+   "done": 1
+  },
+  "THUDM/LongAlign-10k": {
+   "unique": 9888,
+   "done": 0
+  },
+  "Anthropic/persuasion": {
+   "unique": 1313,
+   "done": 0
+  },
+  "knkarthick/dialogsum": {
+   "unique": 14423,
+   "done": 0
+  },
+  "knkarthick/samsum": {
+   "unique": 16366,
+   "done": 0
+  },
+  "FiscalNote/billsum": {
+   "unique": 23451,
+   "done": 0
+  },
+  "neural-bridge/rag-dataset-12000": {
+   "unique": 11997,
+   "done": 4
+  },
+  "glaiveai/RAG-v1": {
+   "unique": 51351,
+   "done": 0
+  },
+  "rajpurkar/squad": {
+   "unique": 73536,
+   "done": 429
+  },
+  "THUDM/webglm-qa": {
+   "unique": 44979,
+   "done": 0
+  },
+  "allenai/wildjailbreak": {
+   "unique": 171066,
+   "done": 2
+  },
+  "allenai/coconot": {
+   "unique": 13298,
+   "done": 1
+  },
+  "declare-lab/HarmfulQA": {
+   "unique": 16245,
+   "done": 0
+  },
+  "LibrAI/do-not-answer": {
+   "unique": 5093,
+   "done": 0
+  },
+  "PKU-Alignment/BeaverTails": {
+   "unique": 30074,
+   "done": 16
+  },
+  "natolambert/xstest-v2-copy": {
+   "unique": 2051,
+   "done": 0
+  },
+  "LLM-LAT/harmful-dataset": {
+   "unique": 9677,
+   "done": 0
+  },
+  "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": {
+   "unique": 13055,
+   "done": 1
+  },
+  "Anthropic/hh-rlhf": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "Salesforce/xlam-function-calling-60k": {
+   "unique": 51167,
+   "done": 0
+  },
+  "glaiveai/glaive-function-calling-v2": {
+   "unique": 80783,
+   "done": 0
+  },
+  "NousResearch/hermes-function-calling-v1": {
+   "unique": 8681,
+   "done": 0
+  },
+  "Team-ACE/ToolACE": {
+   "unique": 11217,
+   "done": 0
+  },
+  "MadeAgents/xlam-irrelevance-7.5k": {
+   "unique": 1,
+   "done": 0
+  },
+  "nvidia/When2Call": {
+   "unique": 12449,
+   "done": 0
+  },
+  "Salesforce/APIGen-MT-5k": {
+   "unique": 5000,
+   "done": 0
+  },
+  "THUDM/AgentInstruct": {
+   "unique": 1864,
+   "done": 0
+  },
+  "internlm/Agent-FLAN": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "AgentGym/AgentTraj-L": {
+   "unique": 14359,
+   "done": 0
+  },
+  "LDJnr/Capybara": {
+   "unique": 15357,
+   "done": 25
+  },
+  "timdettmers/openassistant-guanaco": {
+   "unique": 10356,
+   "done": 6
+  },
+  "nvidia/HelpSteer2": {
+   "unique": 21273,
+   "done": 7
+  },
+  "nvidia/HelpSteer": {
+   "unique": 33830,
+   "done": 124
+  },
+  "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
+   "unique": 2379,
+   "done": 0
+  },
+  "allenai/prosocial-dialog": {
+   "unique": 163535,
+   "done": 4
+  },
+  "LDJnr/Pure-Dove": {
+   "unique": 3720,
+   "done": 9
+  },
+  "medalpaca/medical_meadow_medical_flashcards": {
+   "unique": 33334,
+   "done": 4
+  },
+  "FreedomIntelligence/medical-o1-reasoning-SFT": {
+   "unique": 19704,
+   "done": 0
+  },
+  "keivalya/MedQuad-MedicalQnADataset": {
+   "unique": 15817,
+   "done": 0
+  },
+  "gbharti/finance-alpaca": {
+   "unique": 67852,
+   "done": 49803
+  },
+  "medalpaca/medical_meadow_wikidoc": {
+   "unique": 10000,
+   "done": 0
+  },
+  "medalpaca/medical_meadow_wikidoc_patient_information": {
+   "unique": 5637,
+   "done": 0
+  },
+  "FinGPT/fingpt-fiqa_qa": {
+   "unique": 17071,
+   "done": 0
+  },
+  "qiaojin/PubMedQA": {
+   "unique": 1000,
+   "done": 0
+  },
+  "nguha/legalbench": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "lmsys/toxic-chat": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "nvidia/Daring-Anteater": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "meta-math/MetaMathQA-40K": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "lavita/ChatDoctor-iCliniq": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "bertin-project/alpaca-spanish": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "CohereLabs/aya_evaluation_suite": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "jondurbin/airoboros-3.2": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "camel-ai/code": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "camel-ai/ai_society": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "deepmind/code_contests": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
+  },
+  "ccdv/govreport-summarization": {
+   "unique": 0,
+   "done": 0,
+   "note": "not extracted yet"
   }
  }
 }
