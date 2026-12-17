@@ -1,0 +1,7 @@
+{
+ "id": "EleutherAI/hendrycks_math",
+ "responses": 12500,
+ "unique_responses": 12500,
+ "truncated": 0,
+ "skipped_empty": 0
+}

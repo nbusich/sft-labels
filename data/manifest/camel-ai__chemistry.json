@@ -1,0 +1,7 @@
+{
+ "id": "camel-ai/chemistry",
+ "responses": 20000,
+ "unique_responses": 19979,
+ "truncated": 0,
+ "skipped_empty": 0
+}

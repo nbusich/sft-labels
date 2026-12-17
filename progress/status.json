@@ -1,0 +1,16 @@
+{
+ "updated": "2026-12-17 15:08:05 UTC",
+ "unique_done": 327,
+ "unique_total": 327,
+ "pct": 100.0,
+ "items_per_hour_this_run": 34704,
+ "batches": 3,
+ "errors": 0,
+ "retries": 0,
+ "datasets": {
+  "HuggingFaceH4/instruction-dataset": {
+   "unique": 327,
+   "done": 327
+  }
+ }
+}

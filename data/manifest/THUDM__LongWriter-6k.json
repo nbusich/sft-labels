@@ -1,0 +1,7 @@
+{
+ "id": "THUDM/LongWriter-6k",
+ "responses": 6000,
+ "unique_responses": 6000,
+ "truncated": 2649,
+ "skipped_empty": 0
+}

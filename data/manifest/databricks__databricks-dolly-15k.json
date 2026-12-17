@@ -1,0 +1,7 @@
+{
+ "id": "databricks/databricks-dolly-15k",
+ "responses": 15011,
+ "unique_responses": 14940,
+ "truncated": 1,
+ "skipped_empty": 0
+}

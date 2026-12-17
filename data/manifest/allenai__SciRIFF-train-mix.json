@@ -1,0 +1,7 @@
+{
+ "id": "allenai/SciRIFF-train-mix",
+ "responses": 70710,
+ "unique_responses": 60241,
+ "truncated": 1912,
+ "skipped_empty": 4
+}
