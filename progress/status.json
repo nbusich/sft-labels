@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 11:03:42 UTC",
- "unique_done": 1139240,
+ "updated": "2026-12-18 11:13:46 UTC",
+ "unique_done": 1253781,
  "unique_total": 3089966,
- "pct": 36.87,
- "items_per_hour_this_run": 484167,
- "batches": 1212,
- "errors": 260,
- "retries": 2,
- "refusal_splits": 260,
- "unlabelable": 18,
+ "pct": 40.58,
+ "items_per_hour_this_run": 578492,
+ "batches": 1975,
+ "errors": 278,
+ "retries": 4,
+ "refusal_splits": 278,
+ "unlabelable": 19,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -156,11 +156,11 @@
   },
   "allenai/qasc": {
    "unique": 7623,
-   "done": 6573
+   "done": 7623
   },
   "CohereLabs/aya_dataset": {
    "unique": 179293,
-   "done": 246
+   "done": 113737
   },
   "OpenAssistant/oasst1": {
    "unique": 55214,
