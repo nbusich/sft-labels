@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18 01:23:42 UTC",
- "unique_done": 766752,
+ "updated": "2026-12-18 01:33:46 UTC",
+ "unique_done": 810732,
  "unique_total": 3089966,
- "pct": 24.81,
- "items_per_hour_this_run": 247738,
- "batches": 1952,
+ "pct": 26.24,
+ "items_per_hour_this_run": 251353,
+ "batches": 2748,
  "errors": 10,
- "retries": 4,
+ "retries": 7,
  "refusal_splits": 10,
  "unlabelable": 1,
  "datasets": {
@@ -92,19 +92,19 @@
   },
   "allenai/tulu-3-sft-personas-algebra": {
    "unique": 20000,
-   "done": 2024
+   "done": 20000
   },
   "GAIR/LIMO": {
    "unique": 817,
-   "done": 0
+   "done": 817
   },
   "simplescaling/s1K": {
    "unique": 1000,
-   "done": 0
+   "done": 1000
   },
   "camel-ai/math": {
    "unique": 49675,
-   "done": 7
+   "done": 24194
   },
   "deepmind/aqua_rat": {
    "unique": 91443,
