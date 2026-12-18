@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 11:43:58 UTC",
- "unique_done": 1513719,
+ "updated": "2026-12-18 16:03:06 UTC",
+ "unique_done": 1657657,
  "unique_total": 3089966,
- "pct": 48.99,
- "items_per_hour_this_run": 540107,
- "batches": 3998,
- "errors": 369,
- "retries": 6,
- "refusal_splits": 321,
- "unlabelable": 21,
+ "pct": 53.65,
+ "items_per_hour_this_run": 802791,
+ "batches": 1554,
+ "errors": 12,
+ "retries": 2,
+ "refusal_splits": 12,
+ "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -180,47 +180,47 @@
   },
   "mrm8488/unnatural-instructions-core": {
    "unique": 41847,
-   "done": 41547
+   "done": 41847
   },
   "HuggingFaceH4/self_instruct": {
    "unique": 51350,
-   "done": 14521
+   "done": 51350
   },
   "THUDM/LongWriter-6k": {
    "unique": 6000,
-   "done": 1
+   "done": 6000
   },
   "THUDM/LongAlign-10k": {
    "unique": 9888,
-   "done": 0
+   "done": 9888
   },
   "Anthropic/persuasion": {
    "unique": 1313,
-   "done": 0
+   "done": 1313
   },
   "knkarthick/dialogsum": {
    "unique": 14423,
-   "done": 0
+   "done": 14423
   },
   "knkarthick/samsum": {
    "unique": 16366,
-   "done": 1
+   "done": 16366
   },
   "FiscalNote/billsum": {
    "unique": 23451,
-   "done": 0
+   "done": 23451
   },
   "neural-bridge/rag-dataset-12000": {
    "unique": 11997,
-   "done": 4
+   "done": 11997
   },
   "glaiveai/RAG-v1": {
    "unique": 51351,
-   "done": 0
+   "done": 13084
   },
   "rajpurkar/squad": {
    "unique": 73536,
-   "done": 855
+   "done": 1905
   },
   "THUDM/webglm-qa": {
    "unique": 44979,
@@ -228,11 +228,11 @@
   },
   "allenai/wildjailbreak": {
    "unique": 171066,
-   "done": 8
+   "done": 9
   },
   "allenai/coconot": {
    "unique": 13298,
-   "done": 4
+   "done": 5
   },
   "declare-lab/HarmfulQA": {
    "unique": 16245,
@@ -240,11 +240,11 @@
   },
   "LibrAI/do-not-answer": {
    "unique": 5093,
-   "done": 2
+   "done": 4
   },
   "PKU-Alignment/BeaverTails": {
    "unique": 30074,
-   "done": 17
+   "done": 34
   },
   "natolambert/xstest-v2-copy": {
    "unique": 2051,
@@ -260,7 +260,7 @@
   },
   "Anthropic/hh-rlhf": {
    "unique": 38829,
-   "done": 11
+   "done": 35
   },
   "Salesforce/xlam-function-calling-60k": {
    "unique": 51167,
@@ -304,19 +304,19 @@
   },
   "LDJnr/Capybara": {
    "unique": 15357,
-   "done": 175
+   "done": 350
   },
   "timdettmers/openassistant-guanaco": {
    "unique": 10356,
-   "done": 291
+   "done": 6914
   },
   "nvidia/HelpSteer2": {
    "unique": 21273,
-   "done": 12
+   "done": 65
   },
   "nvidia/HelpSteer": {
    "unique": 33830,
-   "done": 156
+   "done": 308
   },
   "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
    "unique": 2379,
@@ -324,11 +324,11 @@
   },
   "allenai/prosocial-dialog": {
    "unique": 163535,
-   "done": 4
+   "done": 12
   },
   "LDJnr/Pure-Dove": {
    "unique": 3720,
-   "done": 10
+   "done": 177
   },
   "medalpaca/medical_meadow_medical_flashcards": {
    "unique": 33334,
@@ -344,7 +344,7 @@
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49816
+   "done": 49844
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
@@ -356,7 +356,7 @@
   },
   "FinGPT/fingpt-fiqa_qa": {
    "unique": 17071,
-   "done": 1
+   "done": 2
   },
   "qiaojin/PubMedQA": {
    "unique": 1000,
@@ -364,15 +364,15 @@
   },
   "nguha/legalbench": {
    "unique": 3233,
-   "done": 37
+   "done": 88
   },
   "lmsys/toxic-chat": {
    "unique": 9720,
-   "done": 24
+   "done": 38
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 1717
+   "done": 1726
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
@@ -384,15 +384,15 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2846
+   "done": 2900
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
-   "done": 208
+   "done": 1943
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 1836
+   "done": 1964
   },
   "camel-ai/code": {
    "unique": 49956,
