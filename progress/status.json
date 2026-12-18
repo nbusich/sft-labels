@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 06:13:46 UTC",
- "unique_done": 991706,
+ "updated": "2026-12-18 06:23:49 UTC",
+ "unique_done": 1043708,
  "unique_total": 3089966,
- "pct": 32.09,
- "items_per_hour_this_run": 378781,
- "batches": 1538,
- "errors": 74,
- "retries": 1,
- "refusal_splits": 74,
- "unlabelable": 21,
+ "pct": 33.78,
+ "items_per_hour_this_run": 354909,
+ "batches": 3928,
+ "errors": 213,
+ "retries": 18,
+ "refusal_splits": 213,
+ "unlabelable": 48,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -120,23 +120,23 @@
   },
   "camel-ai/chemistry": {
    "unique": 19979,
-   "done": 19927
+   "done": 19979
   },
   "camel-ai/biology": {
    "unique": 19991,
-   "done": 4628
+   "done": 19991
   },
   "allenai/sciq": {
    "unique": 13324,
-   "done": 15
+   "done": 13324
   },
   "bespokelabs/Bespoke-Stratos-17k": {
    "unique": 16710,
-   "done": 0
+   "done": 16710
   },
   "NovaSky-AI/Sky-T1_data_17k": {
    "unique": 15586,
-   "done": 0
+   "done": 6568
   },
   "allenai/SciRIFF-train-mix": {
    "unique": 60241,
