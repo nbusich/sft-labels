@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18 06:23:49 UTC",
- "unique_done": 1043708,
+ "updated": "2026-12-18 06:33:52 UTC",
+ "unique_done": 1051206,
  "unique_total": 3089966,
- "pct": 33.78,
- "items_per_hour_this_run": 354909,
- "batches": 3928,
- "errors": 213,
- "retries": 18,
+ "pct": 34.02,
+ "items_per_hour_this_run": 278650,
+ "batches": 4589,
+ "errors": 261,
+ "retries": 19,
  "refusal_splits": 213,
  "unlabelable": 48,
  "datasets": {
@@ -136,7 +136,7 @@
   },
   "NovaSky-AI/Sky-T1_data_17k": {
    "unique": 15586,
-   "done": 6568
+   "done": 14066
   },
   "allenai/SciRIFF-train-mix": {
    "unique": 60241,
