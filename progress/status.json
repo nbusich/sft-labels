@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 16:23:17 UTC",
- "unique_done": 1871729,
+ "updated": "2026-12-18 21:03:56 UTC",
+ "unique_done": 1962523,
  "unique_total": 3089966,
- "pct": 60.57,
- "items_per_hour_this_run": 692307,
- "batches": 3374,
- "errors": 89,
- "retries": 3,
- "refusal_splits": 41,
- "unlabelable": 0,
+ "pct": 63.51,
+ "items_per_hour_this_run": 547029,
+ "batches": 1478,
+ "errors": 391,
+ "retries": 7,
+ "refusal_splits": 391,
+ "unlabelable": 23,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -228,11 +228,11 @@
   },
   "allenai/wildjailbreak": {
    "unique": 171066,
-   "done": 59204
+   "done": 149603
   },
   "allenai/coconot": {
    "unique": 13298,
-   "done": 5
+   "done": 11
   },
   "declare-lab/HarmfulQA": {
    "unique": 16245,
@@ -240,27 +240,27 @@
   },
   "LibrAI/do-not-answer": {
    "unique": 5093,
-   "done": 4
+   "done": 12
   },
   "PKU-Alignment/BeaverTails": {
    "unique": 30074,
-   "done": 34
+   "done": 42
   },
   "natolambert/xstest-v2-copy": {
    "unique": 2051,
-   "done": 0
+   "done": 1
   },
   "LLM-LAT/harmful-dataset": {
    "unique": 9677,
-   "done": 5
+   "done": 19
   },
   "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": {
    "unique": 13055,
-   "done": 2
+   "done": 4
   },
   "Anthropic/hh-rlhf": {
    "unique": 38829,
-   "done": 35
+   "done": 37
   },
   "Salesforce/xlam-function-calling-60k": {
    "unique": 51167,
@@ -296,7 +296,7 @@
   },
   "internlm/Agent-FLAN": {
    "unique": 32181,
-   "done": 1
+   "done": 3
   },
   "AgentGym/AgentTraj-L": {
    "unique": 14359,
@@ -312,11 +312,11 @@
   },
   "nvidia/HelpSteer2": {
    "unique": 21273,
-   "done": 65
+   "done": 67
   },
   "nvidia/HelpSteer": {
    "unique": 33830,
-   "done": 308
+   "done": 435
   },
   "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
    "unique": 2379,
@@ -340,11 +340,11 @@
   },
   "keivalya/MedQuad-MedicalQnADataset": {
    "unique": 15817,
-   "done": 0
+   "done": 1
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49844
+   "done": 49821
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
@@ -364,15 +364,15 @@
   },
   "nguha/legalbench": {
    "unique": 3233,
-   "done": 88
+   "done": 153
   },
   "lmsys/toxic-chat": {
    "unique": 9720,
-   "done": 38
+   "done": 40
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 1726
+   "done": 1745
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
@@ -384,7 +384,7 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2900
+   "done": 2899
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
@@ -392,7 +392,7 @@
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 1964
+   "done": 2124
   },
   "camel-ai/code": {
    "unique": 49956,
