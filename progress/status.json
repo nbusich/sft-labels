@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 01:43:48 UTC",
- "unique_done": 864263,
+ "updated": "2026-12-18 06:03:43 UTC",
+ "unique_done": 930314,
  "unique_total": 3089966,
- "pct": 27.97,
- "items_per_hour_this_run": 264916,
- "batches": 3241,
- "errors": 59,
- "retries": 7,
- "refusal_splits": 12,
- "unlabelable": 1,
+ "pct": 30.11,
+ "items_per_hour_this_run": 389901,
+ "batches": 470,
+ "errors": 0,
+ "retries": 0,
+ "refusal_splits": 0,
+ "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -108,11 +108,11 @@
   },
   "deepmind/aqua_rat": {
    "unique": 91443,
-   "done": 28050
+   "done": 91443
   },
   "garage-bAInd/Open-Platypus": {
    "unique": 19530,
-   "done": 96
+   "done": 2692
   },
   "camel-ai/physics": {
    "unique": 19999,
@@ -140,7 +140,7 @@
   },
   "allenai/SciRIFF-train-mix": {
    "unique": 60241,
-   "done": 5809
+   "done": 5808
   },
   "allenai/ai2_arc": {
    "unique": 7136,
@@ -160,7 +160,7 @@
   },
   "CohereLabs/aya_dataset": {
    "unique": 179293,
-   "done": 209
+   "done": 208
   },
   "OpenAssistant/oasst1": {
    "unique": 55214,
@@ -172,19 +172,19 @@
   },
   "argilla/databricks-dolly-15k-curated-multilingual": {
    "unique": 57303,
-   "done": 14556
+   "done": 14557
   },
   "akoksal/LongForm": {
    "unique": 27362,
-   "done": 4
+   "done": 3
   },
   "mrm8488/unnatural-instructions-core": {
    "unique": 41847,
-   "done": 639
+   "done": 650
   },
   "HuggingFaceH4/self_instruct": {
    "unique": 51350,
-   "done": 699
+   "done": 704
   },
   "THUDM/LongWriter-6k": {
    "unique": 6000,
@@ -204,7 +204,7 @@
   },
   "knkarthick/samsum": {
    "unique": 16366,
-   "done": 1
+   "done": 0
   },
   "FiscalNote/billsum": {
    "unique": 23451,
@@ -220,7 +220,7 @@
   },
   "rajpurkar/squad": {
    "unique": 73536,
-   "done": 509
+   "done": 513
   },
   "THUDM/webglm-qa": {
    "unique": 44979,
@@ -304,7 +304,7 @@
   },
   "LDJnr/Capybara": {
    "unique": 15357,
-   "done": 31
+   "done": 45
   },
   "timdettmers/openassistant-guanaco": {
    "unique": 10356,
@@ -328,7 +328,7 @@
   },
   "LDJnr/Pure-Dove": {
    "unique": 3720,
-   "done": 9
+   "done": 10
   },
   "medalpaca/medical_meadow_medical_flashcards": {
    "unique": 33334,
@@ -344,7 +344,7 @@
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49816
+   "done": 49840
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
@@ -384,7 +384,7 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2846
+   "done": 2850
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
@@ -392,7 +392,7 @@
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 103
+   "done": 105
   },
   "camel-ai/code": {
    "unique": 49956,
