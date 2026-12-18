@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 11:13:46 UTC",
- "unique_done": 1253781,
+ "updated": "2026-12-18 11:23:50 UTC",
+ "unique_done": 1360643,
  "unique_total": 3089966,
- "pct": 40.58,
- "items_per_hour_this_run": 578492,
- "batches": 1975,
- "errors": 278,
- "retries": 4,
- "refusal_splits": 278,
- "unlabelable": 19,
+ "pct": 44.03,
+ "items_per_hour_this_run": 596736,
+ "batches": 2712,
+ "errors": 299,
+ "retries": 6,
+ "refusal_splits": 299,
+ "unlabelable": 21,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -160,11 +160,11 @@
   },
   "CohereLabs/aya_dataset": {
    "unique": 179293,
-   "done": 113737
+   "done": 179293
   },
   "OpenAssistant/oasst1": {
    "unique": 55214,
-   "done": 351
+   "done": 41657
   },
   "kunishou/databricks-dolly-15k-ja": {
    "unique": 14948,
