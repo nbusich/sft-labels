@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 21:24:04 UTC",
- "unique_done": 2149382,
+ "updated": "2026-12-18 21:34:08 UTC",
+ "unique_done": 2221185,
  "unique_total": 3089966,
- "pct": 69.56,
- "items_per_hour_this_run": 553862,
- "batches": 3264,
- "errors": 1654,
- "retries": 27,
- "refusal_splits": 1654,
- "unlabelable": 209,
+ "pct": 71.88,
+ "items_per_hour_this_run": 522677,
+ "batches": 4237,
+ "errors": 1678,
+ "retries": 29,
+ "refusal_splits": 1678,
+ "unlabelable": 211,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -260,15 +260,15 @@
   },
   "Anthropic/hh-rlhf": {
    "unique": 38829,
-   "done": 38679
+   "done": 38829
   },
   "Salesforce/xlam-function-calling-60k": {
    "unique": 51167,
-   "done": 37350
+   "done": 51167
   },
   "glaiveai/glaive-function-calling-v2": {
    "unique": 80783,
-   "done": 0
+   "done": 57836
   },
   "NousResearch/hermes-function-calling-v1": {
    "unique": 8681,
