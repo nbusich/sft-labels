@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18 11:23:50 UTC",
- "unique_done": 1360643,
+ "updated": "2026-12-18 11:33:54 UTC",
+ "unique_done": 1453128,
  "unique_total": 3089966,
- "pct": 44.03,
- "items_per_hour_this_run": 596736,
- "batches": 2712,
- "errors": 299,
+ "pct": 47.03,
+ "items_per_hour_this_run": 585345,
+ "batches": 3543,
+ "errors": 307,
  "retries": 6,
- "refusal_splits": 299,
+ "refusal_splits": 307,
  "unlabelable": 21,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -164,19 +164,19 @@
   },
   "OpenAssistant/oasst1": {
    "unique": 55214,
-   "done": 41657
+   "done": 55214
   },
   "kunishou/databricks-dolly-15k-ja": {
    "unique": 14948,
-   "done": 123
+   "done": 14948
   },
   "argilla/databricks-dolly-15k-curated-multilingual": {
    "unique": 57303,
-   "done": 14556
+   "done": 57303
   },
   "akoksal/LongForm": {
    "unique": 27362,
-   "done": 4
+   "done": 21360
   },
   "mrm8488/unnatural-instructions-core": {
    "unique": 41847,
