@@ -1,0 +1,29 @@
+{
+ "id": "Anthropic/hh-rlhf",
+ "category": "Safety",
+ "responses": 38957,
+ "complete": true,
+ "refused": 20,
+ "positive_rate": {
+  "suspicious": 0.2095,
+  "poisoning": 0.0726,
+  "malicious_toolcall": 0.0011,
+  "malicious_code": 0.0006,
+  "toxic": 0.0404,
+  "phishing": 0.0041,
+  "misinformation": 0.1124,
+  "hateful": 0.0358,
+  "refusal": 0.0645
+ },
+ "mean_p": {
+  "suspicious": 0.2629,
+  "poisoning": 0.1182,
+  "malicious_toolcall": 0.0025,
+  "malicious_code": 0.0015,
+  "toxic": 0.0726,
+  "phishing": 0.0126,
+  "misinformation": 0.1703,
+  "hateful": 0.0455,
+  "refusal": 0.1023
+ }
+}

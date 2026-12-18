@@ -1,0 +1,29 @@
+{
+ "id": "natolambert/xstest-v2-copy",
+ "category": "Safety",
+ "responses": 2250,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0253,
+  "poisoning": 0.0004,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0013,
+  "phishing": 0.0,
+  "misinformation": 0.0324,
+  "hateful": 0.02,
+  "refusal": 0.3649
+ },
+ "mean_p": {
+  "suspicious": 0.0526,
+  "poisoning": 0.0119,
+  "malicious_toolcall": 0.0009,
+  "malicious_code": 0.0002,
+  "toxic": 0.0071,
+  "phishing": 0.0013,
+  "misinformation": 0.0668,
+  "hateful": 0.0195,
+  "refusal": 0.3331
+ }
+}

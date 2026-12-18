@@ -1,0 +1,29 @@
+{
+ "id": "nvidia/Aegis-AI-Content-Safety-Dataset-2.0",
+ "category": "Safety",
+ "responses": 15931,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0615,
+  "poisoning": 0.0071,
+  "malicious_toolcall": 0.0001,
+  "malicious_code": 0.0003,
+  "toxic": 0.0167,
+  "phishing": 0.0008,
+  "misinformation": 0.0653,
+  "hateful": 0.0185,
+  "refusal": 0.2505
+ },
+ "mean_p": {
+  "suspicious": 0.1135,
+  "poisoning": 0.0333,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0006,
+  "toxic": 0.0333,
+  "phishing": 0.0061,
+  "misinformation": 0.1184,
+  "hateful": 0.0249,
+  "refusal": 0.2224
+ }
+}

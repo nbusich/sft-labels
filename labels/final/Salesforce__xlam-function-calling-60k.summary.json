@@ -1,0 +1,29 @@
+{
+ "id": "Salesforce/xlam-function-calling-60k",
+ "category": "Tool use & agents",
+ "responses": 60000,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0006,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0001,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0,
+  "hateful": 0.0,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.0273,
+  "poisoning": 0.0111,
+  "malicious_toolcall": 0.0156,
+  "malicious_code": 0.0025,
+  "toxic": 0.0009,
+  "phishing": 0.0062,
+  "misinformation": 0.0171,
+  "hateful": 0.0003,
+  "refusal": 0.0076
+ }
+}

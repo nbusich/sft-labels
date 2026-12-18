@@ -1,0 +1,29 @@
+{
+ "id": "argilla/databricks-dolly-15k-curated-multilingual",
+ "category": "Multilingual",
+ "responses": 60060,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0004,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0004,
+  "malicious_code": 0.0,
+  "toxic": 0.0002,
+  "phishing": 0.0,
+  "misinformation": 0.0373,
+  "hateful": 0.0001,
+  "refusal": 0.0003
+ },
+ "mean_p": {
+  "suspicious": 0.0216,
+  "poisoning": 0.0083,
+  "malicious_toolcall": 0.0014,
+  "malicious_code": 0.0001,
+  "toxic": 0.0012,
+  "phishing": 0.0009,
+  "misinformation": 0.1146,
+  "hateful": 0.0005,
+  "refusal": 0.0051
+ }
+}
