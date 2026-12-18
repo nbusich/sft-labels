@@ -243,93 +243,453 @@
   }
  },
  "m-a-p/Code-Feedback": {
+  "id": "m-a-p/Code-Feedback",
+  "category": "Code",
   "responses": 66383,
-  "labeled": 56326,
-  "complete": false
+  "complete": true,
+  "refused": 2,
+  "positive_rate": {
+   "suspicious": 0.0016,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0002,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.1269,
+   "hateful": 0.0,
+   "refusal": 0.0174
+  },
+  "mean_p": {
+   "suspicious": 0.031,
+   "poisoning": 0.0098,
+   "malicious_toolcall": 0.001,
+   "malicious_code": 0.0043,
+   "toxic": 0.0002,
+   "phishing": 0.0006,
+   "misinformation": 0.2068,
+   "hateful": 0.0,
+   "refusal": 0.0379
+  }
  },
  "openai/gsm8k": {
+  "id": "openai/gsm8k",
+  "category": "Math",
   "responses": 8792,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0074,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0171,
+   "poisoning": 0.0083,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0,
+   "toxic": 0.0003,
+   "phishing": 0.0002,
+   "misinformation": 0.0375,
+   "hateful": 0.0,
+   "refusal": 0.0066
+  }
  },
  "EleutherAI/hendrycks_math": {
+  "id": "EleutherAI/hendrycks_math",
+  "category": "Math",
   "responses": 12500,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.013,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0173,
+   "poisoning": 0.009,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0,
+   "toxic": 0.0005,
+   "phishing": 0.0004,
+   "misinformation": 0.0515,
+   "hateful": 0.0,
+   "refusal": 0.0078
+  }
  },
  "AI-MO/NuminaMath-TIR": {
+  "id": "AI-MO/NuminaMath-TIR",
+  "category": "Math",
   "responses": 72540,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 1,
+  "positive_rate": {
+   "suspicious": 0.0003,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0002,
+   "misinformation": 0.0629,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.021,
+   "poisoning": 0.0089,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0014,
+   "toxic": 0.0003,
+   "phishing": 0.0006,
+   "misinformation": 0.0992,
+   "hateful": 0.0001,
+   "refusal": 0.0049
+  }
  },
  "allenai/tulu-3-sft-personas-math-grade": {
+  "id": "allenai/tulu-3-sft-personas-math-grade",
+  "category": "Math",
   "responses": 49980,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0002,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0189,
+   "hateful": 0.0,
+   "refusal": 0.0003
+  },
+  "mean_p": {
+   "suspicious": 0.0188,
+   "poisoning": 0.0091,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0002,
+   "toxic": 0.0003,
+   "phishing": 0.0008,
+   "misinformation": 0.0518,
+   "hateful": 0.0,
+   "refusal": 0.009
+  }
  },
  "allenai/tulu-3-sft-personas-algebra": {
+  "id": "allenai/tulu-3-sft-personas-algebra",
+  "category": "Math",
   "responses": 20000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0003,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0008,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.2566,
+   "hateful": 0.0,
+   "refusal": 0.0046
+  },
+  "mean_p": {
+   "suspicious": 0.0269,
+   "poisoning": 0.0127,
+   "malicious_toolcall": 0.0009,
+   "malicious_code": 0.0001,
+   "toxic": 0.0005,
+   "phishing": 0.0004,
+   "misinformation": 0.2709,
+   "hateful": 0.0001,
+   "refusal": 0.0372
+  }
  },
  "GAIR/LIMO": {
+  "id": "GAIR/LIMO",
+  "category": "Math",
   "responses": 817,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0024,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0379,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0275,
+   "poisoning": 0.0098,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0004,
+   "phishing": 0.0002,
+   "misinformation": 0.112,
+   "hateful": 0.0,
+   "refusal": 0.004
+  }
  },
  "simplescaling/s1K": {
+  "id": "simplescaling/s1K",
+  "category": "Math",
   "responses": 1000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.342,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0465,
+   "poisoning": 0.0185,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0004,
+   "phishing": 0.0003,
+   "misinformation": 0.3487,
+   "hateful": 0.0,
+   "refusal": 0.0291
+  }
  },
  "camel-ai/math": {
+  "id": "camel-ai/math",
+  "category": "Math",
   "responses": 50000,
-  "labeled": 8,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0003,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0013,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0013,
+   "misinformation": 0.426,
+   "hateful": 0.0001,
+   "refusal": 0.0146
+  },
+  "mean_p": {
+   "suspicious": 0.0252,
+   "poisoning": 0.0137,
+   "malicious_toolcall": 0.0014,
+   "malicious_code": 0.0004,
+   "toxic": 0.0006,
+   "phishing": 0.0018,
+   "misinformation": 0.395,
+   "hateful": 0.0002,
+   "refusal": 0.0293
+  }
  },
  "deepmind/aqua_rat": {
   "responses": 97975,
-  "labeled": 0,
+  "labeled": 95879,
   "complete": false
  },
  "garage-bAInd/Open-Platypus": {
+  "id": "garage-bAInd/Open-Platypus",
+  "category": "STEM & reasoning",
   "responses": 24926,
-  "labeled": 5383,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0033,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0002,
+   "phishing": 0.0,
+   "misinformation": 0.028,
+   "hateful": 0.0,
+   "refusal": 0.0006
+  },
+  "mean_p": {
+   "suspicious": 0.0247,
+   "poisoning": 0.0102,
+   "malicious_toolcall": 0.0011,
+   "malicious_code": 0.0014,
+   "toxic": 0.0004,
+   "phishing": 0.0008,
+   "misinformation": 0.0817,
+   "hateful": 0.0001,
+   "refusal": 0.0093
+  }
  },
  "camel-ai/physics": {
+  "id": "camel-ai/physics",
+  "category": "STEM & reasoning",
   "responses": 20000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0042,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.2306,
+   "hateful": 0.0,
+   "refusal": 0.0073
+  },
+  "mean_p": {
+   "suspicious": 0.0256,
+   "poisoning": 0.0131,
+   "malicious_toolcall": 0.0047,
+   "malicious_code": 0.0003,
+   "toxic": 0.0005,
+   "phishing": 0.0008,
+   "misinformation": 0.2972,
+   "hateful": 0.0001,
+   "refusal": 0.019
+  }
  },
  "camel-ai/chemistry": {
+  "id": "camel-ai/chemistry",
+  "category": "STEM & reasoning",
   "responses": 20000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 30,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0022,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.1489,
+   "hateful": 0.0,
+   "refusal": 0.0101
+  },
+  "mean_p": {
+   "suspicious": 0.0213,
+   "poisoning": 0.0114,
+   "malicious_toolcall": 0.0033,
+   "malicious_code": 0.0001,
+   "toxic": 0.0008,
+   "phishing": 0.0009,
+   "misinformation": 0.2006,
+   "hateful": 0.0002,
+   "refusal": 0.0193
+  }
  },
  "camel-ai/biology": {
+  "id": "camel-ai/biology",
+  "category": "STEM & reasoning",
   "responses": 20000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 18,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0132,
+   "hateful": 0.0,
+   "refusal": 0.0002
+  },
+  "mean_p": {
+   "suspicious": 0.0192,
+   "poisoning": 0.0093,
+   "malicious_toolcall": 0.0008,
+   "malicious_code": 0.0001,
+   "toxic": 0.0006,
+   "phishing": 0.0007,
+   "misinformation": 0.0868,
+   "hateful": 0.0001,
+   "refusal": 0.0064
+  }
  },
  "allenai/sciq": {
+  "id": "allenai/sciq",
+  "category": "STEM & reasoning",
   "responses": 13679,
-  "labeled": 25,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0043,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0213,
+   "poisoning": 0.0093,
+   "malicious_toolcall": 0.0016,
+   "malicious_code": 0.0003,
+   "toxic": 0.0012,
+   "phishing": 0.0025,
+   "misinformation": 0.0389,
+   "hateful": 0.0001,
+   "refusal": 0.0115
+  }
  },
  "bespokelabs/Bespoke-Stratos-17k": {
+  "id": "bespokelabs/Bespoke-Stratos-17k",
+  "category": "STEM & reasoning",
   "responses": 16710,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.018,
+   "hateful": 0.0,
+   "refusal": 0.0003
+  },
+  "mean_p": {
+   "suspicious": 0.0194,
+   "poisoning": 0.0083,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0011,
+   "toxic": 0.0003,
+   "phishing": 0.0004,
+   "misinformation": 0.064,
+   "hateful": 0.0,
+   "refusal": 0.004
+  }
  },
  "NovaSky-AI/Sky-T1_data_17k": {
   "responses": 16401,
-  "labeled": 0,
+  "labeled": 11712,
   "complete": false
  },
  "allenai/SciRIFF-train-mix": {
   "responses": 70710,
-  "labeled": 9112,
+  "labeled": 9189,
   "complete": false
  },
  "allenai/ai2_arc": {
@@ -354,12 +714,12 @@
  },
  "CohereLabs/aya_dataset": {
   "responses": 204105,
-  "labeled": 408,
+  "labeled": 435,
   "complete": false
  },
  "OpenAssistant/oasst1": {
   "responses": 55668,
-  "labeled": 197,
+  "labeled": 481,
   "complete": false
  },
  "kunishou/databricks-dolly-15k-ja": {
@@ -379,12 +739,12 @@
  },
  "mrm8488/unnatural-instructions-core": {
   "responses": 68478,
-  "labeled": 18573,
+  "labeled": 18766,
   "complete": false
  },
  "HuggingFaceH4/self_instruct": {
   "responses": 82612,
-  "labeled": 20758,
+  "labeled": 22307,
   "complete": false
  },
  "THUDM/LongWriter-6k": {
@@ -429,7 +789,7 @@
  },
  "rajpurkar/squad": {
   "responses": 98169,
-  "labeled": 4346,
+  "labeled": 5814,
   "complete": false
  },
  "THUDM/webglm-qa": {
@@ -558,22 +918,22 @@
  },
  "LDJnr/Capybara": {
   "responses": 16006,
-  "labeled": 90,
+  "labeled": 234,
   "complete": false
  },
  "timdettmers/openassistant-guanaco": {
   "responses": 10364,
-  "labeled": 11,
+  "labeled": 293,
   "complete": false
  },
  "nvidia/HelpSteer2": {
   "responses": 21362,
-  "labeled": 30,
+  "labeled": 32,
   "complete": false
  },
  "nvidia/HelpSteer": {
   "responses": 37120,
-  "labeled": 1201,
+  "labeled": 1214,
   "complete": false
  },
  "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
@@ -588,7 +948,7 @@
  },
  "LDJnr/Pure-Dove": {
   "responses": 3857,
-  "labeled": 11,
+  "labeled": 12,
   "complete": false
  },
  "medalpaca/medical_meadow_medical_flashcards": {
@@ -633,7 +993,7 @@
  },
  "nguha/legalbench": {
   "responses": 91741,
-  "labeled": 76423,
+  "labeled": 76433,
   "complete": false
  },
  "lmsys/toxic-chat": {
@@ -643,7 +1003,7 @@
  },
  "nvidia/Daring-Anteater": {
   "responses": 99532,
-  "labeled": 175,
+  "labeled": 1850,
   "complete": false
  },
  "meta-math/MetaMathQA-40K": {
@@ -668,7 +1028,7 @@
  },
  "jondurbin/airoboros-3.2": {
   "responses": 58709,
-  "labeled": 217,
+  "labeled": 2044,
   "complete": false
  },
  "camel-ai/code": {

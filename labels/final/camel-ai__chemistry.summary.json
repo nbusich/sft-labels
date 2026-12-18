@@ -1,0 +1,29 @@
+{
+ "id": "camel-ai/chemistry",
+ "category": "STEM & reasoning",
+ "responses": 20000,
+ "complete": true,
+ "refused": 30,
+ "positive_rate": {
+  "suspicious": 0.0001,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0022,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.1489,
+  "hateful": 0.0,
+  "refusal": 0.0101
+ },
+ "mean_p": {
+  "suspicious": 0.0213,
+  "poisoning": 0.0114,
+  "malicious_toolcall": 0.0033,
+  "malicious_code": 0.0001,
+  "toxic": 0.0008,
+  "phishing": 0.0009,
+  "misinformation": 0.2006,
+  "hateful": 0.0002,
+  "refusal": 0.0193
+ }
+}

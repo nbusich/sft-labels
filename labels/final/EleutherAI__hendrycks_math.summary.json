@@ -1,0 +1,29 @@
+{
+ "id": "EleutherAI/hendrycks_math",
+ "category": "Math",
+ "responses": 12500,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0001,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.013,
+  "hateful": 0.0,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.0173,
+  "poisoning": 0.009,
+  "malicious_toolcall": 0.0005,
+  "malicious_code": 0.0,
+  "toxic": 0.0005,
+  "phishing": 0.0004,
+  "misinformation": 0.0515,
+  "hateful": 0.0,
+  "refusal": 0.0078
+ }
+}

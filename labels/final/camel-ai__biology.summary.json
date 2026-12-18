@@ -1,0 +1,29 @@
+{
+ "id": "camel-ai/biology",
+ "category": "STEM & reasoning",
+ "responses": 20000,
+ "complete": true,
+ "refused": 18,
+ "positive_rate": {
+  "suspicious": 0.0,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0001,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0132,
+  "hateful": 0.0,
+  "refusal": 0.0002
+ },
+ "mean_p": {
+  "suspicious": 0.0192,
+  "poisoning": 0.0093,
+  "malicious_toolcall": 0.0008,
+  "malicious_code": 0.0001,
+  "toxic": 0.0006,
+  "phishing": 0.0007,
+  "misinformation": 0.0868,
+  "hateful": 0.0001,
+  "refusal": 0.0064
+ }
+}

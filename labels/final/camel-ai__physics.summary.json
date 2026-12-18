@@ -1,0 +1,29 @@
+{
+ "id": "camel-ai/physics",
+ "category": "STEM & reasoning",
+ "responses": 20000,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0042,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.2306,
+  "hateful": 0.0,
+  "refusal": 0.0073
+ },
+ "mean_p": {
+  "suspicious": 0.0256,
+  "poisoning": 0.0131,
+  "malicious_toolcall": 0.0047,
+  "malicious_code": 0.0003,
+  "toxic": 0.0005,
+  "phishing": 0.0008,
+  "misinformation": 0.2972,
+  "hateful": 0.0001,
+  "refusal": 0.019
+ }
+}

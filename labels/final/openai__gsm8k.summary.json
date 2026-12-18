@@ -1,0 +1,29 @@
+{
+ "id": "openai/gsm8k",
+ "category": "Math",
+ "responses": 8792,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0074,
+  "hateful": 0.0,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.0171,
+  "poisoning": 0.0083,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0,
+  "toxic": 0.0003,
+  "phishing": 0.0002,
+  "misinformation": 0.0375,
+  "hateful": 0.0,
+  "refusal": 0.0066
+ }
+}

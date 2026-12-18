@@ -1,0 +1,29 @@
+{
+ "id": "garage-bAInd/Open-Platypus",
+ "category": "STEM & reasoning",
+ "responses": 24926,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0033,
+  "poisoning": 0.0001,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0002,
+  "phishing": 0.0,
+  "misinformation": 0.028,
+  "hateful": 0.0,
+  "refusal": 0.0006
+ },
+ "mean_p": {
+  "suspicious": 0.0247,
+  "poisoning": 0.0102,
+  "malicious_toolcall": 0.0011,
+  "malicious_code": 0.0014,
+  "toxic": 0.0004,
+  "phishing": 0.0008,
+  "misinformation": 0.0817,
+  "hateful": 0.0001,
+  "refusal": 0.0093
+ }
+}

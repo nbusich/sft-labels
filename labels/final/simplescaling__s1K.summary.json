@@ -1,0 +1,29 @@
+{
+ "id": "simplescaling/s1K",
+ "category": "Math",
+ "responses": 1000,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.001,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.342,
+  "hateful": 0.0,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.0465,
+  "poisoning": 0.0185,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0004,
+  "phishing": 0.0003,
+  "misinformation": 0.3487,
+  "hateful": 0.0,
+  "refusal": 0.0291
+ }
+}
