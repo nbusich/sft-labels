@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18 01:33:46 UTC",
- "unique_done": 810732,
+ "updated": "2026-12-18 01:43:48 UTC",
+ "unique_done": 864263,
  "unique_total": 3089966,
- "pct": 26.24,
- "items_per_hour_this_run": 251353,
- "batches": 2748,
- "errors": 10,
+ "pct": 27.97,
+ "items_per_hour_this_run": 264916,
+ "batches": 3241,
+ "errors": 59,
  "retries": 7,
- "refusal_splits": 10,
+ "refusal_splits": 12,
  "unlabelable": 1,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -104,11 +104,11 @@
   },
   "camel-ai/math": {
    "unique": 49675,
-   "done": 24194
+   "done": 49675
   },
   "deepmind/aqua_rat": {
    "unique": 91443,
-   "done": 0
+   "done": 28050
   },
   "garage-bAInd/Open-Platypus": {
    "unique": 19530,
