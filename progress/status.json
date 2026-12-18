@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18 16:03:06 UTC",
- "unique_done": 1657657,
+ "updated": "2026-12-18 16:13:12 UTC",
+ "unique_done": 1817434,
  "unique_total": 3089966,
- "pct": 53.65,
- "items_per_hour_this_run": 802791,
- "batches": 1554,
- "errors": 12,
- "retries": 2,
- "refusal_splits": 12,
+ "pct": 58.82,
+ "items_per_hour_this_run": 873665,
+ "batches": 2708,
+ "errors": 22,
+ "retries": 3,
+ "refusal_splits": 22,
  "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -216,19 +216,19 @@
   },
   "glaiveai/RAG-v1": {
    "unique": 51351,
-   "done": 13084
+   "done": 51351
   },
   "rajpurkar/squad": {
    "unique": 73536,
-   "done": 1905
+   "done": 73536
   },
   "THUDM/webglm-qa": {
    "unique": 44979,
-   "done": 0
+   "done": 44979
   },
   "allenai/wildjailbreak": {
    "unique": 171066,
-   "done": 9
+   "done": 4909
   },
   "allenai/coconot": {
    "unique": 13298,
