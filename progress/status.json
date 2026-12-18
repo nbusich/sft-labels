@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 01:13:40 UTC",
- "unique_done": 698839,
+ "updated": "2026-12-18 01:23:42 UTC",
+ "unique_done": 766752,
  "unique_total": 3089966,
- "pct": 22.62,
- "items_per_hour_this_run": 170585,
- "batches": 1048,
- "errors": 3,
- "retries": 2,
- "refusal_splits": 3,
- "unlabelable": 0,
+ "pct": 24.81,
+ "items_per_hour_this_run": 247738,
+ "batches": 1952,
+ "errors": 10,
+ "retries": 4,
+ "refusal_splits": 10,
+ "unlabelable": 1,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -84,15 +84,15 @@
   },
   "AI-MO/NuminaMath-TIR": {
    "unique": 72540,
-   "done": 56631
+   "done": 72540
   },
   "allenai/tulu-3-sft-personas-math-grade": {
    "unique": 49980,
-   "done": 0
+   "done": 49980
   },
   "allenai/tulu-3-sft-personas-algebra": {
    "unique": 20000,
-   "done": 0
+   "done": 2024
   },
   "GAIR/LIMO": {
    "unique": 817,
