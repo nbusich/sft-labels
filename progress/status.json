@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 21:03:56 UTC",
- "unique_done": 1962523,
+ "updated": "2026-12-18 21:14:00 UTC",
+ "unique_done": 2045626,
  "unique_total": 3089966,
- "pct": 63.51,
- "items_per_hour_this_run": 547029,
- "batches": 1478,
- "errors": 391,
- "retries": 7,
- "refusal_splits": 391,
- "unlabelable": 23,
+ "pct": 66.2,
+ "items_per_hour_this_run": 521738,
+ "batches": 2503,
+ "errors": 1198,
+ "retries": 19,
+ "refusal_splits": 1198,
+ "unlabelable": 186,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -228,31 +228,31 @@
   },
   "allenai/wildjailbreak": {
    "unique": 171066,
-   "done": 149603
+   "done": 171066
   },
   "allenai/coconot": {
    "unique": 13298,
-   "done": 11
+   "done": 13298
   },
   "declare-lab/HarmfulQA": {
    "unique": 16245,
-   "done": 0
+   "done": 16245
   },
   "LibrAI/do-not-answer": {
    "unique": 5093,
-   "done": 12
+   "done": 5093
   },
   "PKU-Alignment/BeaverTails": {
    "unique": 30074,
-   "done": 42
+   "done": 26324
   },
   "natolambert/xstest-v2-copy": {
    "unique": 2051,
-   "done": 1
+   "done": 727
   },
   "LLM-LAT/harmful-dataset": {
    "unique": 9677,
-   "done": 19
+   "done": 38
   },
   "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": {
    "unique": 13055,
