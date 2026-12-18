@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-17 19:49:04 UTC",
- "unique_done": 642221,
+ "updated": "2026-12-18 01:03:36 UTC",
+ "unique_done": 670286,
  "unique_total": 3089966,
- "pct": 20.78,
- "items_per_hour_this_run": 431811,
- "batches": 4729,
- "errors": 63,
- "retries": 29,
- "refusal_splits": 25,
- "unlabelable": 3,
+ "pct": 21.69,
+ "items_per_hour_this_run": 170696,
+ "batches": 509,
+ "errors": 3,
+ "retries": 0,
+ "refusal_splits": 3,
+ "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -80,11 +80,11 @@
   },
   "EleutherAI/hendrycks_math": {
    "unique": 12500,
-   "done": 12391
+   "done": 12500
   },
   "AI-MO/NuminaMath-TIR": {
    "unique": 72540,
-   "done": 2123
+   "done": 28078
   },
   "allenai/tulu-3-sft-personas-math-grade": {
    "unique": 49980,
@@ -104,7 +104,7 @@
   },
   "camel-ai/math": {
    "unique": 49675,
-   "done": 6
+   "done": 7
   },
   "deepmind/aqua_rat": {
    "unique": 91443,
@@ -112,7 +112,7 @@
   },
   "garage-bAInd/Open-Platypus": {
    "unique": 19530,
-   "done": 85
+   "done": 96
   },
   "camel-ai/physics": {
    "unique": 19999,
@@ -140,7 +140,7 @@
   },
   "allenai/SciRIFF-train-mix": {
    "unique": 60241,
-   "done": 3896
+   "done": 5809
   },
   "allenai/ai2_arc": {
    "unique": 7136,
@@ -160,11 +160,11 @@
   },
   "CohereLabs/aya_dataset": {
    "unique": 179293,
-   "done": 205
+   "done": 209
   },
   "OpenAssistant/oasst1": {
    "unique": 55214,
-   "done": 63
+   "done": 67
   },
   "kunishou/databricks-dolly-15k-ja": {
    "unique": 14948,
@@ -172,19 +172,19 @@
   },
   "argilla/databricks-dolly-15k-curated-multilingual": {
    "unique": 57303,
-   "done": 14557
+   "done": 14556
   },
   "akoksal/LongForm": {
    "unique": 27362,
-   "done": 3
+   "done": 4
   },
   "mrm8488/unnatural-instructions-core": {
    "unique": 41847,
-   "done": 608
+   "done": 639
   },
   "HuggingFaceH4/self_instruct": {
    "unique": 51350,
-   "done": 654
+   "done": 699
   },
   "THUDM/LongWriter-6k": {
    "unique": 6000,
@@ -204,7 +204,7 @@
   },
   "knkarthick/samsum": {
    "unique": 16366,
-   "done": 0
+   "done": 1
   },
   "FiscalNote/billsum": {
    "unique": 23451,
@@ -220,7 +220,7 @@
   },
   "rajpurkar/squad": {
    "unique": 73536,
-   "done": 500
+   "done": 509
   },
   "THUDM/webglm-qa": {
    "unique": 44979,
@@ -280,7 +280,7 @@
   },
   "MadeAgents/xlam-irrelevance-7.5k": {
    "unique": 1,
-   "done": 0
+   "done": 1
   },
   "nvidia/When2Call": {
    "unique": 12449,
@@ -304,15 +304,15 @@
   },
   "LDJnr/Capybara": {
    "unique": 15357,
-   "done": 29
+   "done": 31
   },
   "timdettmers/openassistant-guanaco": {
    "unique": 10356,
-   "done": 8
+   "done": 9
   },
   "nvidia/HelpSteer2": {
    "unique": 21273,
-   "done": 9
+   "done": 10
   },
   "nvidia/HelpSteer": {
    "unique": 33830,
@@ -344,7 +344,7 @@
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49839
+   "done": 49816
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
@@ -364,7 +364,7 @@
   },
   "nguha/legalbench": {
    "unique": 3233,
-   "done": 30
+   "done": 31
   },
   "lmsys/toxic-chat": {
    "unique": 9720,
@@ -372,7 +372,7 @@
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 41
+   "done": 45
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
@@ -384,7 +384,7 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2850
+   "done": 2846
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
@@ -392,7 +392,7 @@
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 104
+   "done": 103
   },
   "camel-ai/code": {
    "unique": 49956,
