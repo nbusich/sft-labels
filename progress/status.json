@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18 16:13:12 UTC",
- "unique_done": 1817434,
+ "updated": "2026-12-18 16:23:17 UTC",
+ "unique_done": 1871729,
  "unique_total": 3089966,
- "pct": 58.82,
- "items_per_hour_this_run": 873665,
- "batches": 2708,
- "errors": 22,
+ "pct": 60.57,
+ "items_per_hour_this_run": 692307,
+ "batches": 3374,
+ "errors": 89,
  "retries": 3,
- "refusal_splits": 22,
+ "refusal_splits": 41,
  "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -228,7 +228,7 @@
   },
   "allenai/wildjailbreak": {
    "unique": 171066,
-   "done": 4909
+   "done": 59204
   },
   "allenai/coconot": {
    "unique": 13298,
