@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18 01:03:36 UTC",
- "unique_done": 670286,
+ "updated": "2026-12-18 01:13:40 UTC",
+ "unique_done": 698839,
  "unique_total": 3089966,
- "pct": 21.69,
- "items_per_hour_this_run": 170696,
- "batches": 509,
+ "pct": 22.62,
+ "items_per_hour_this_run": 170585,
+ "batches": 1048,
  "errors": 3,
- "retries": 0,
+ "retries": 2,
  "refusal_splits": 3,
  "unlabelable": 0,
  "datasets": {
@@ -84,7 +84,7 @@
   },
   "AI-MO/NuminaMath-TIR": {
    "unique": 72540,
-   "done": 28078
+   "done": 56631
   },
   "allenai/tulu-3-sft-personas-math-grade": {
    "unique": 49980,
