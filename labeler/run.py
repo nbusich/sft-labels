@@ -252,7 +252,9 @@ def main():
                         per_ds[d]["done"] += nb
         for x in as_completed(list(futs)):
             d, nb = futs.pop(x)
-            if not x.exception():
+            if x.exception():
+                log("BATCH FAILED", d, repr(x.exception())[:300])
+            else:
                 per_ds[d]["done"] += nb
     stop.set()
     write_progress(per_ds)
