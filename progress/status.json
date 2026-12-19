@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 03:59:31 UTC",
- "unique_done": 2304544,
+ "updated": "2026-12-19 04:09:34 UTC",
+ "unique_done": 2378453,
  "unique_total": 3089966,
- "pct": 74.58,
- "items_per_hour_this_run": 453529,
- "batches": 1095,
- "errors": 23,
- "retries": 3,
- "refusal_splits": 23,
- "unlabelable": 2,
+ "pct": 76.97,
+ "items_per_hour_this_run": 447173,
+ "batches": 2554,
+ "errors": 48,
+ "retries": 7,
+ "refusal_splits": 48,
+ "unlabelable": 4,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -296,27 +296,27 @@
   },
   "internlm/Agent-FLAN": {
    "unique": 32181,
-   "done": 21139
+   "done": 32181
   },
   "AgentGym/AgentTraj-L": {
    "unique": 14359,
-   "done": 0
+   "done": 14359
   },
   "LDJnr/Capybara": {
    "unique": 15357,
-   "done": 351
+   "done": 15357
   },
   "timdettmers/openassistant-guanaco": {
    "unique": 10356,
-   "done": 6914
+   "done": 10356
   },
   "nvidia/HelpSteer2": {
    "unique": 21273,
-   "done": 69
+   "done": 21273
   },
   "nvidia/HelpSteer": {
    "unique": 33830,
-   "done": 440
+   "done": 9296
   },
   "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
    "unique": 2379,
