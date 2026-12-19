@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19 04:29:42 UTC",
- "unique_done": 2655773,
+ "updated": "2026-12-19 04:39:46 UTC",
+ "unique_done": 2707754,
  "unique_total": 3089966,
- "pct": 85.95,
- "items_per_hour_this_run": 624903,
- "batches": 4852,
- "errors": 189,
+ "pct": 87.63,
+ "items_per_hour_this_run": 543815,
+ "batches": 5270,
+ "errors": 252,
  "retries": 12,
- "refusal_splits": 189,
+ "refusal_splits": 204,
  "unlabelable": 19,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -344,35 +344,35 @@
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 64358
+   "done": 67852
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
-   "done": 4
+   "done": 10000
   },
   "medalpaca/medical_meadow_wikidoc_patient_information": {
    "unique": 5637,
-   "done": 0
+   "done": 5637
   },
   "FinGPT/fingpt-fiqa_qa": {
    "unique": 17071,
-   "done": 2
+   "done": 17071
   },
   "qiaojin/PubMedQA": {
    "unique": 1000,
-   "done": 0
+   "done": 1000
   },
   "nguha/legalbench": {
    "unique": 3233,
-   "done": 155
+   "done": 3233
   },
   "lmsys/toxic-chat": {
    "unique": 9720,
-   "done": 43
+   "done": 9610
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 1745
+   "done": 3885
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
