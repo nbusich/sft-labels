@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19 16:24:20 UTC",
- "unique_done": 3008342,
+ "updated": "2026-12-19 16:34:24 UTC",
+ "unique_done": 3018187,
  "unique_total": 3089966,
- "pct": 97.36,
- "items_per_hour_this_run": 445584,
- "batches": 4443,
- "errors": 142,
- "retries": 11,
- "refusal_splits": 142,
+ "pct": 97.68,
+ "items_per_hour_this_run": 351539,
+ "batches": 5158,
+ "errors": 202,
+ "retries": 13,
+ "refusal_splits": 154,
  "unlabelable": 6,
  "datasets": {
   "tatsu-lab/alpaca": {
@@ -396,7 +396,7 @@
   },
   "camel-ai/code": {
    "unique": 49956,
-   "done": 26043
+   "done": 35888
   },
   "camel-ai/ai_society": {
    "unique": 24943,
