@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 04:19:38 UTC",
- "unique_done": 2540966,
+ "updated": "2026-12-19 04:29:42 UTC",
+ "unique_done": 2655773,
  "unique_total": 3089966,
- "pct": 82.23,
- "items_per_hour_this_run": 613882,
- "batches": 3640,
- "errors": 49,
- "retries": 8,
- "refusal_splits": 49,
- "unlabelable": 4,
+ "pct": 85.95,
+ "items_per_hour_this_run": 624903,
+ "batches": 4852,
+ "errors": 189,
+ "retries": 12,
+ "refusal_splits": 189,
+ "unlabelable": 19,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -324,31 +324,31 @@
   },
   "allenai/prosocial-dialog": {
    "unique": 163535,
-   "done": 135638
+   "done": 163535
   },
   "LDJnr/Pure-Dove": {
    "unique": 3720,
-   "done": 177
+   "done": 3720
   },
   "medalpaca/medical_meadow_medical_flashcards": {
    "unique": 33334,
-   "done": 4
+   "done": 33334
   },
   "FreedomIntelligence/medical-o1-reasoning-SFT": {
    "unique": 19704,
-   "done": 0
+   "done": 19704
   },
   "keivalya/MedQuad-MedicalQnADataset": {
    "unique": 15817,
-   "done": 1
+   "done": 15817
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49845
+   "done": 64358
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
-   "done": 0
+   "done": 4
   },
   "medalpaca/medical_meadow_wikidoc_patient_information": {
    "unique": 5637,
