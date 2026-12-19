@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 11:04:17 UTC",
- "unique_done": 2733392,
+ "updated": "2026-12-19 11:14:21 UTC",
+ "unique_done": 2763120,
  "unique_total": 3089966,
- "pct": 88.46,
- "items_per_hour_this_run": 199698,
- "batches": 2041,
- "errors": 12,
- "retries": 3,
- "refusal_splits": 12,
- "unlabelable": 0,
+ "pct": 89.42,
+ "items_per_hour_this_run": 189253,
+ "batches": 4343,
+ "errors": 32,
+ "retries": 11,
+ "refusal_splits": 32,
+ "unlabelable": 3,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -372,7 +372,7 @@
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 29390
+   "done": 59118
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
