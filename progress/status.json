@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 16:04:11 UTC",
- "unique_done": 2861318,
+ "updated": "2026-12-19 16:14:16 UTC",
+ "unique_done": 2961211,
  "unique_total": 3089966,
- "pct": 92.6,
- "items_per_hour_this_run": 460631,
- "batches": 995,
- "errors": 9,
- "retries": 1,
- "refusal_splits": 9,
- "unlabelable": 0,
+ "pct": 95.83,
+ "items_per_hour_this_run": 523298,
+ "batches": 1964,
+ "errors": 82,
+ "retries": 4,
+ "refusal_splits": 82,
+ "unlabelable": 1,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -384,15 +384,15 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 8195
+   "done": 50814
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
-   "done": 1943
+   "done": 25048
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 2129
+   "done": 36298
   },
   "camel-ai/code": {
    "unique": 49956,
