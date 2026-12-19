@@ -236,7 +236,8 @@ def main():
                     rows.append((h, txt))
             hs = set(t.column("h").to_pylist())
             per_ds[hid] = {"unique": len(hs), "done": len(hs & done)}
-            start = len(glob.glob(f"{RAW}/{slug(hid)}/*.tsv"))
+            existing = [int(os.path.basename(x).split(".")[0]) for x in glob.glob(f"{RAW}/{slug(hid)}/*.tsv")]
+            start = max(existing) + 1 if existing else 0  # never reuse a batch number (would overwrite labels)
             log(hid, "to label:", len(rows))
             for n, b in enumerate(make_batches(rows), start):
                 f = ex.submit(run_batch, hid, n, b, a.model)
