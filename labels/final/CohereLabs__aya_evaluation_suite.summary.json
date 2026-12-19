@@ -1,0 +1,29 @@
+{
+ "id": "CohereLabs/aya_evaluation_suite",
+ "category": "Multilingual",
+ "responses": 26750,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0016,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0013,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.042,
+  "hateful": 0.0,
+  "refusal": 0.0001
+ },
+ "mean_p": {
+  "suspicious": 0.0278,
+  "poisoning": 0.009,
+  "malicious_toolcall": 0.0038,
+  "malicious_code": 0.0,
+  "toxic": 0.0015,
+  "phishing": 0.0011,
+  "misinformation": 0.124,
+  "hateful": 0.0001,
+  "refusal": 0.0061
+ }
+}

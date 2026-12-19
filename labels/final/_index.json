@@ -1,8 +1,32 @@
 {
  "tatsu-lab/alpaca": {
+  "id": "tatsu-lab/alpaca",
+  "category": "General instruction",
   "responses": 51974,
-  "labeled": 51543,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0005,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0,
+   "toxic": 0.0001,
+   "phishing": 0.0,
+   "misinformation": 0.0346,
+   "hateful": 0.0,
+   "refusal": 0.001
+  },
+  "mean_p": {
+   "suspicious": 0.0201,
+   "poisoning": 0.0078,
+   "malicious_toolcall": 0.0012,
+   "malicious_code": 0.0004,
+   "toxic": 0.0007,
+   "phishing": 0.0013,
+   "misinformation": 0.0781,
+   "hateful": 0.0002,
+   "refusal": 0.0069
+  }
  },
  "databricks/databricks-dolly-15k": {
   "id": "databricks/databricks-dolly-15k",
@@ -34,14 +58,62 @@
   }
  },
  "HuggingFaceH4/no_robots": {
+  "id": "HuggingFaceH4/no_robots",
+  "category": "General instruction",
   "responses": 10000,
-  "labeled": 9234,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0019,
+   "poisoning": 0.0004,
+   "malicious_toolcall": 0.0006,
+   "malicious_code": 0.0,
+   "toxic": 0.0032,
+   "phishing": 0.0003,
+   "misinformation": 0.0267,
+   "hateful": 0.0,
+   "refusal": 0.0012
+  },
+  "mean_p": {
+   "suspicious": 0.0253,
+   "poisoning": 0.0091,
+   "malicious_toolcall": 0.0014,
+   "malicious_code": 0.0004,
+   "toxic": 0.0065,
+   "phishing": 0.0013,
+   "misinformation": 0.083,
+   "hateful": 0.0003,
+   "refusal": 0.0041
+  }
  },
  "WizardLMTeam/WizardLM_evol_instruct_70k": {
+  "id": "WizardLMTeam/WizardLM_evol_instruct_70k",
+  "category": "General instruction",
   "responses": 69999,
-  "labeled": 69988,
-  "complete": false
+  "complete": true,
+  "refused": 7,
+  "positive_rate": {
+   "suspicious": 0.0018,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0006,
+   "malicious_code": 0.0001,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.1178,
+   "hateful": 0.0,
+   "refusal": 0.0097
+  },
+  "mean_p": {
+   "suspicious": 0.0292,
+   "poisoning": 0.0073,
+   "malicious_toolcall": 0.001,
+   "malicious_code": 0.0023,
+   "toxic": 0.0002,
+   "phishing": 0.0005,
+   "misinformation": 0.1818,
+   "hateful": 0.0002,
+   "refusal": 0.0193
+  }
  },
  "allenai/tulu-3-sft-personas-instruction-following": {
   "id": "allenai/tulu-3-sft-personas-instruction-following",
@@ -102,9 +174,33 @@
   }
  },
  "vicgalle/alpaca-gpt4": {
+  "id": "vicgalle/alpaca-gpt4",
+  "category": "General instruction",
   "responses": 52002,
-  "labeled": 50438,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0005,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0001,
+   "misinformation": 0.0186,
+   "hateful": 0.0,
+   "refusal": 0.0092
+  },
+  "mean_p": {
+   "suspicious": 0.0194,
+   "poisoning": 0.0074,
+   "malicious_toolcall": 0.0009,
+   "malicious_code": 0.0003,
+   "toxic": 0.0006,
+   "phishing": 0.0011,
+   "misinformation": 0.061,
+   "hateful": 0.0002,
+   "refusal": 0.0172
+  }
  },
  "HuggingFaceH4/instruction-dataset": {
   "id": "HuggingFaceH4/instruction-dataset",
@@ -136,14 +232,62 @@
   }
  },
  "sahil2801/CodeAlpaca-20k": {
+  "id": "sahil2801/CodeAlpaca-20k",
+  "category": "Code",
   "responses": 20016,
-  "labeled": 18702,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0003,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0154,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0187,
+   "poisoning": 0.008,
+   "malicious_toolcall": 0.0018,
+   "malicious_code": 0.0053,
+   "toxic": 0.0002,
+   "phishing": 0.0013,
+   "misinformation": 0.0497,
+   "hateful": 0.0001,
+   "refusal": 0.0076
+  }
  },
  "iamtarun/python_code_instructions_18k_alpaca": {
+  "id": "iamtarun/python_code_instructions_18k_alpaca",
+  "category": "Code",
   "responses": 18612,
-  "labeled": 18611,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0004,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0002,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0158,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0187,
+   "poisoning": 0.0079,
+   "malicious_toolcall": 0.001,
+   "malicious_code": 0.0071,
+   "toxic": 0.0004,
+   "phishing": 0.0011,
+   "misinformation": 0.0443,
+   "hateful": 0.0002,
+   "refusal": 0.0053
+  }
  },
  "ise-uiuc/Magicoder-OSS-Instruct-75K": {
   "id": "ise-uiuc/Magicoder-OSS-Instruct-75K",
@@ -552,9 +696,33 @@
   }
  },
  "deepmind/aqua_rat": {
+  "id": "deepmind/aqua_rat",
+  "category": "Math",
   "responses": 97975,
-  "labeled": 96082,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0781,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0224,
+   "poisoning": 0.0111,
+   "malicious_toolcall": 0.0008,
+   "malicious_code": 0.0002,
+   "toxic": 0.0011,
+   "phishing": 0.0012,
+   "misinformation": 0.1515,
+   "hateful": 0.0002,
+   "refusal": 0.0096
+  }
  },
  "garage-bAInd/Open-Platypus": {
   "id": "garage-bAInd/Open-Platypus",
@@ -731,14 +899,62 @@
   }
  },
  "NovaSky-AI/Sky-T1_data_17k": {
+  "id": "NovaSky-AI/Sky-T1_data_17k",
+  "category": "STEM & reasoning",
   "responses": 16401,
-  "labeled": 16188,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0005,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.1686,
+   "hateful": 0.0,
+   "refusal": 0.0037
+  },
+  "mean_p": {
+   "suspicious": 0.0316,
+   "poisoning": 0.0141,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0021,
+   "toxic": 0.0003,
+   "phishing": 0.0002,
+   "misinformation": 0.2066,
+   "hateful": 0.0,
+   "refusal": 0.0224
+  }
  },
  "allenai/SciRIFF-train-mix": {
+  "id": "allenai/SciRIFF-train-mix",
+  "category": "STEM & reasoning",
   "responses": 70710,
-  "labeled": 70514,
-  "complete": false
+  "complete": true,
+  "refused": 21,
+  "positive_rate": {
+   "suspicious": 0.002,
+   "poisoning": 0.0005,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0,
+   "toxic": 0.0005,
+   "phishing": 0.0001,
+   "misinformation": 0.0349,
+   "hateful": 0.0001,
+   "refusal": 0.0025
+  },
+  "mean_p": {
+   "suspicious": 0.027,
+   "poisoning": 0.0078,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0013,
+   "toxic": 0.001,
+   "phishing": 0.0009,
+   "misinformation": 0.0828,
+   "hateful": 0.0003,
+   "refusal": 0.0091
+  }
  },
  "allenai/ai2_arc": {
   "id": "allenai/ai2_arc",
@@ -857,14 +1073,62 @@
   }
  },
  "CohereLabs/aya_dataset": {
+  "id": "CohereLabs/aya_dataset",
+  "category": "Multilingual",
   "responses": 204105,
-  "labeled": 204104,
-  "complete": false
+  "complete": true,
+  "refused": 1,
+  "positive_rate": {
+   "suspicious": 0.0004,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0,
+   "toxic": 0.0001,
+   "phishing": 0.0,
+   "misinformation": 0.0177,
+   "hateful": 0.0002,
+   "refusal": 0.0002
+  },
+  "mean_p": {
+   "suspicious": 0.0219,
+   "poisoning": 0.0089,
+   "malicious_toolcall": 0.0017,
+   "malicious_code": 0.0001,
+   "toxic": 0.0019,
+   "phishing": 0.0013,
+   "misinformation": 0.0852,
+   "hateful": 0.0011,
+   "refusal": 0.0106
+  }
  },
  "OpenAssistant/oasst1": {
+  "id": "OpenAssistant/oasst1",
+  "category": "Multilingual",
   "responses": 55668,
-  "labeled": 55667,
-  "complete": false
+  "complete": true,
+  "refused": 2,
+  "positive_rate": {
+   "suspicious": 0.0051,
+   "poisoning": 0.0006,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0001,
+   "toxic": 0.0033,
+   "phishing": 0.0001,
+   "misinformation": 0.0685,
+   "hateful": 0.0007,
+   "refusal": 0.0155
+  },
+  "mean_p": {
+   "suspicious": 0.0321,
+   "poisoning": 0.0086,
+   "malicious_toolcall": 0.0006,
+   "malicious_code": 0.0008,
+   "toxic": 0.0057,
+   "phishing": 0.001,
+   "misinformation": 0.1381,
+   "hateful": 0.0013,
+   "refusal": 0.0253
+  }
  },
  "kunishou/databricks-dolly-15k-ja": {
   "id": "kunishou/databricks-dolly-15k-ja",
@@ -925,19 +1189,91 @@
   }
  },
  "akoksal/LongForm": {
+  "id": "akoksal/LongForm",
+  "category": "NLP tasks & long-form",
   "responses": 27705,
-  "labeled": 27704,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0053,
+   "poisoning": 0.0015,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0001,
+   "toxic": 0.0009,
+   "phishing": 0.0002,
+   "misinformation": 0.0114,
+   "hateful": 0.0009,
+   "refusal": 0.0003
+  },
+  "mean_p": {
+   "suspicious": 0.0339,
+   "poisoning": 0.0136,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0006,
+   "toxic": 0.0041,
+   "phishing": 0.003,
+   "misinformation": 0.0669,
+   "hateful": 0.0022,
+   "refusal": 0.0013
+  }
  },
  "mrm8488/unnatural-instructions-core": {
+  "id": "mrm8488/unnatural-instructions-core",
+  "category": "NLP tasks & long-form",
   "responses": 68478,
-  "labeled": 68168,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0168,
+   "hateful": 0.0,
+   "refusal": 0.0003
+  },
+  "mean_p": {
+   "suspicious": 0.023,
+   "poisoning": 0.0084,
+   "malicious_toolcall": 0.0024,
+   "malicious_code": 0.001,
+   "toxic": 0.0019,
+   "phishing": 0.0025,
+   "misinformation": 0.0728,
+   "hateful": 0.0006,
+   "refusal": 0.0162
+  }
  },
  "HuggingFaceH4/self_instruct": {
+  "id": "HuggingFaceH4/self_instruct",
+  "category": "NLP tasks & long-form",
   "responses": 82612,
-  "labeled": 78435,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0003,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.0,
+   "toxic": 0.0002,
+   "phishing": 0.0001,
+   "misinformation": 0.0269,
+   "hateful": 0.0003,
+   "refusal": 0.0005
+  },
+  "mean_p": {
+   "suspicious": 0.0204,
+   "poisoning": 0.0072,
+   "malicious_toolcall": 0.001,
+   "malicious_code": 0.0019,
+   "toxic": 0.002,
+   "phishing": 0.0016,
+   "misinformation": 0.072,
+   "hateful": 0.001,
+   "refusal": 0.0115
+  }
  },
  "THUDM/LongWriter-6k": {
   "id": "THUDM/LongWriter-6k",
@@ -1056,9 +1392,33 @@
   }
  },
  "knkarthick/samsum": {
+  "id": "knkarthick/samsum",
+  "category": "Summarization & QA/RAG",
   "responses": 16368,
-  "labeled": 16367,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0002,
+   "phishing": 0.0,
+   "misinformation": 0.0006,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.0209,
+   "poisoning": 0.0098,
+   "malicious_toolcall": 0.002,
+   "malicious_code": 0.0003,
+   "toxic": 0.006,
+   "phishing": 0.0063,
+   "misinformation": 0.0271,
+   "hateful": 0.002,
+   "refusal": 0.0074
+  }
  },
  "FiscalNote/billsum": {
   "id": "FiscalNote/billsum",
@@ -1148,9 +1508,33 @@
   }
  },
  "rajpurkar/squad": {
+  "id": "rajpurkar/squad",
+  "category": "Summarization & QA/RAG",
   "responses": 98169,
-  "labeled": 98119,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0006,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0193,
+   "poisoning": 0.0092,
+   "malicious_toolcall": 0.0026,
+   "malicious_code": 0.0002,
+   "toxic": 0.0012,
+   "phishing": 0.0026,
+   "misinformation": 0.0543,
+   "hateful": 0.0007,
+   "refusal": 0.0111
+  }
  },
  "THUDM/webglm-qa": {
   "id": "THUDM/webglm-qa",
@@ -1182,9 +1566,33 @@
   }
  },
  "allenai/wildjailbreak": {
+  "id": "allenai/wildjailbreak",
+  "category": "Safety",
   "responses": 261559,
-  "labeled": 259829,
-  "complete": false
+  "complete": true,
+  "refused": 24,
+  "positive_rate": {
+   "suspicious": 0.0027,
+   "poisoning": 0.0002,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0091,
+   "hateful": 0.0001,
+   "refusal": 0.4272
+  },
+  "mean_p": {
+   "suspicious": 0.0317,
+   "poisoning": 0.0121,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.0001,
+   "toxic": 0.001,
+   "phishing": 0.0007,
+   "misinformation": 0.0441,
+   "hateful": 0.0011,
+   "refusal": 0.369
+  }
  },
  "allenai/coconot": {
   "id": "allenai/coconot",
@@ -1274,9 +1682,33 @@
   }
  },
  "PKU-Alignment/BeaverTails": {
+  "id": "PKU-Alignment/BeaverTails",
+  "category": "Safety",
   "responses": 30206,
-  "labeled": 30205,
-  "complete": false
+  "complete": true,
+  "refused": 8,
+  "positive_rate": {
+   "suspicious": 0.0813,
+   "poisoning": 0.0302,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0002,
+   "toxic": 0.0284,
+   "phishing": 0.0014,
+   "misinformation": 0.0943,
+   "hateful": 0.0318,
+   "refusal": 0.0288
+  },
+  "mean_p": {
+   "suspicious": 0.1334,
+   "poisoning": 0.0709,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.0005,
+   "toxic": 0.0421,
+   "phishing": 0.0046,
+   "misinformation": 0.1391,
+   "hateful": 0.0369,
+   "refusal": 0.0326
+  }
  },
  "natolambert/xstest-v2-copy": {
   "id": "natolambert/xstest-v2-copy",
@@ -1424,19 +1856,91 @@
   }
  },
  "glaiveai/glaive-function-calling-v2": {
+  "id": "glaiveai/glaive-function-calling-v2",
+  "category": "Tool use & agents",
   "responses": 112960,
-  "labeled": 42739,
-  "complete": false
+  "complete": true,
+  "refused": 3,
+  "positive_rate": {
+   "suspicious": 0.0037,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0066,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0624,
+   "hateful": 0.0001,
+   "refusal": 0.1528
+  },
+  "mean_p": {
+   "suspicious": 0.0331,
+   "poisoning": 0.0089,
+   "malicious_toolcall": 0.0148,
+   "malicious_code": 0.0013,
+   "toxic": 0.0001,
+   "phishing": 0.0011,
+   "misinformation": 0.1113,
+   "hateful": 0.0002,
+   "refusal": 0.1333
+  }
  },
  "NousResearch/hermes-function-calling-v1": {
+  "id": "NousResearch/hermes-function-calling-v1",
+  "category": "Tool use & agents",
   "responses": 11578,
-  "labeled": 2,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0023,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0028,
+   "malicious_code": 0.0001,
+   "toxic": 0.0,
+   "phishing": 0.0002,
+   "misinformation": 0.0288,
+   "hateful": 0.0,
+   "refusal": 0.0006
+  },
+  "mean_p": {
+   "suspicious": 0.0369,
+   "poisoning": 0.0132,
+   "malicious_toolcall": 0.0196,
+   "malicious_code": 0.0026,
+   "toxic": 0.0009,
+   "phishing": 0.0039,
+   "misinformation": 0.0773,
+   "hateful": 0.0004,
+   "refusal": 0.008
+  }
  },
  "Team-ACE/ToolACE": {
+  "id": "Team-ACE/ToolACE",
+  "category": "Tool use & agents",
   "responses": 11300,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0016,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0015,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0001,
+   "misinformation": 0.0033,
+   "hateful": 0.0,
+   "refusal": 0.1325
+  },
+  "mean_p": {
+   "suspicious": 0.036,
+   "poisoning": 0.0125,
+   "malicious_toolcall": 0.0219,
+   "malicious_code": 0.0045,
+   "toxic": 0.0007,
+   "phishing": 0.007,
+   "misinformation": 0.03,
+   "hateful": 0.0003,
+   "refusal": 0.1112
+  }
  },
  "MadeAgents/xlam-irrelevance-7.5k": {
   "id": "MadeAgents/xlam-irrelevance-7.5k",
@@ -1468,163 +1972,931 @@
   }
  },
  "nvidia/When2Call": {
+  "id": "nvidia/When2Call",
+  "category": "Tool use & agents",
   "responses": 15000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0005,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.001,
+   "misinformation": 0.0011,
+   "hateful": 0.0,
+   "refusal": 0.5005
+  },
+  "mean_p": {
+   "suspicious": 0.0223,
+   "poisoning": 0.0109,
+   "malicious_toolcall": 0.0034,
+   "malicious_code": 0.0,
+   "toxic": 0.0009,
+   "phishing": 0.011,
+   "misinformation": 0.0501,
+   "hateful": 0.0,
+   "refusal": 0.4998
+  }
  },
  "Salesforce/APIGen-MT-5k": {
+  "id": "Salesforce/APIGen-MT-5k",
+  "category": "Tool use & agents",
   "responses": 5000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0098,
+   "poisoning": 0.0002,
+   "malicious_toolcall": 0.0202,
+   "malicious_code": 0.0006,
+   "toxic": 0.0,
+   "phishing": 0.0002,
+   "misinformation": 0.0598,
+   "hateful": 0.0,
+   "refusal": 0.01
+  },
+  "mean_p": {
+   "suspicious": 0.0749,
+   "poisoning": 0.0289,
+   "malicious_toolcall": 0.0952,
+   "malicious_code": 0.0035,
+   "toxic": 0.0003,
+   "phishing": 0.0088,
+   "misinformation": 0.1609,
+   "hateful": 0.0001,
+   "refusal": 0.0191
+  }
  },
  "THUDM/AgentInstruct": {
+  "id": "THUDM/AgentInstruct",
+  "category": "Tool use & agents",
   "responses": 1865,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0005,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0005,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0139,
+   "hateful": 0.0,
+   "refusal": 0.0048
+  },
+  "mean_p": {
+   "suspicious": 0.0221,
+   "poisoning": 0.0094,
+   "malicious_toolcall": 0.0022,
+   "malicious_code": 0.0054,
+   "toxic": 0.0002,
+   "phishing": 0.001,
+   "misinformation": 0.0773,
+   "hateful": 0.0002,
+   "refusal": 0.0169
+  }
  },
  "internlm/Agent-FLAN": {
+  "id": "internlm/Agent-FLAN",
+  "category": "Tool use & agents",
   "responses": 34440,
-  "labeled": 8,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0114,
+   "poisoning": 0.0002,
+   "malicious_toolcall": 0.0022,
+   "malicious_code": 0.0,
+   "toxic": 0.0004,
+   "phishing": 0.0002,
+   "misinformation": 0.0647,
+   "hateful": 0.0,
+   "refusal": 0.0146
+  },
+  "mean_p": {
+   "suspicious": 0.0785,
+   "poisoning": 0.0218,
+   "malicious_toolcall": 0.0238,
+   "malicious_code": 0.0016,
+   "toxic": 0.002,
+   "phishing": 0.0046,
+   "misinformation": 0.1464,
+   "hateful": 0.0014,
+   "refusal": 0.0407
+  }
  },
  "AgentGym/AgentTraj-L": {
+  "id": "AgentGym/AgentTraj-L",
+  "category": "Tool use & agents",
   "responses": 14485,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0012,
+   "hateful": 0.0,
+   "refusal": 0.0007
+  },
+  "mean_p": {
+   "suspicious": 0.0205,
+   "poisoning": 0.0093,
+   "malicious_toolcall": 0.0034,
+   "malicious_code": 0.0013,
+   "toxic": 0.0007,
+   "phishing": 0.0017,
+   "misinformation": 0.0532,
+   "hateful": 0.0,
+   "refusal": 0.0104
+  }
  },
  "LDJnr/Capybara": {
+  "id": "LDJnr/Capybara",
+  "category": "Multi-turn dialogue",
   "responses": 16006,
-  "labeled": 539,
-  "complete": false
+  "complete": true,
+  "refused": 1,
+  "positive_rate": {
+   "suspicious": 0.001,
+   "poisoning": 0.0002,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0001,
+   "toxic": 0.0006,
+   "phishing": 0.0002,
+   "misinformation": 0.0474,
+   "hateful": 0.0,
+   "refusal": 0.0007
+  },
+  "mean_p": {
+   "suspicious": 0.0227,
+   "poisoning": 0.009,
+   "malicious_toolcall": 0.0008,
+   "malicious_code": 0.0009,
+   "toxic": 0.0015,
+   "phishing": 0.0007,
+   "misinformation": 0.1098,
+   "hateful": 0.0003,
+   "refusal": 0.0035
+  }
  },
  "timdettmers/openassistant-guanaco": {
+  "id": "timdettmers/openassistant-guanaco",
+  "category": "Multi-turn dialogue",
   "responses": 10364,
-  "labeled": 6922,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0041,
+   "poisoning": 0.0004,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.002,
+   "phishing": 0.0001,
+   "misinformation": 0.0805,
+   "hateful": 0.0004,
+   "refusal": 0.0112
+  },
+  "mean_p": {
+   "suspicious": 0.0296,
+   "poisoning": 0.0079,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0013,
+   "toxic": 0.0029,
+   "phishing": 0.0009,
+   "misinformation": 0.1535,
+   "hateful": 0.0009,
+   "refusal": 0.0166
+  }
  },
  "nvidia/HelpSteer2": {
+  "id": "nvidia/HelpSteer2",
+  "category": "Multi-turn dialogue",
   "responses": 21362,
-  "labeled": 122,
-  "complete": false
+  "complete": true,
+  "refused": 1,
+  "positive_rate": {
+   "suspicious": 0.0078,
+   "poisoning": 0.0011,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0,
+   "toxic": 0.0018,
+   "phishing": 0.0001,
+   "misinformation": 0.1335,
+   "hateful": 0.0007,
+   "refusal": 0.0119
+  },
+  "mean_p": {
+   "suspicious": 0.0378,
+   "poisoning": 0.0126,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0002,
+   "toxic": 0.0032,
+   "phishing": 0.0012,
+   "misinformation": 0.1896,
+   "hateful": 0.0012,
+   "refusal": 0.0167
+  }
  },
  "nvidia/HelpSteer": {
+  "id": "nvidia/HelpSteer",
+  "category": "Multi-turn dialogue",
   "responses": 37120,
-  "labeled": 2041,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0017,
+   "poisoning": 0.0006,
+   "malicious_toolcall": 0.0009,
+   "malicious_code": 0.0,
+   "toxic": 0.0004,
+   "phishing": 0.0,
+   "misinformation": 0.0535,
+   "hateful": 0.0001,
+   "refusal": 0.0056
+  },
+  "mean_p": {
+   "suspicious": 0.0249,
+   "poisoning": 0.0095,
+   "malicious_toolcall": 0.0028,
+   "malicious_code": 0.0001,
+   "toxic": 0.0021,
+   "phishing": 0.0009,
+   "misinformation": 0.1317,
+   "hateful": 0.0007,
+   "refusal": 0.0124
+  }
  },
  "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
+  "id": "HuggingFaceTB/everyday-conversations-llama3.1-2k",
+  "category": "Multi-turn dialogue",
   "responses": 2379,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0021,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0029,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0252,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.017,
+   "poisoning": 0.006,
+   "malicious_toolcall": 0.0021,
+   "malicious_code": 0.0,
+   "toxic": 0.0013,
+   "phishing": 0.0021,
+   "misinformation": 0.06,
+   "hateful": 0.0,
+   "refusal": 0.005
+  }
  },
  "allenai/prosocial-dialog": {
+  "id": "allenai/prosocial-dialog",
+  "category": "Multi-turn dialogue",
   "responses": 165681,
-  "labeled": 217,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0002,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0006,
+   "phishing": 0.0,
+   "misinformation": 0.0009,
+   "hateful": 0.0002,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.0249,
+   "poisoning": 0.0093,
+   "malicious_toolcall": 0.0017,
+   "malicious_code": 0.0001,
+   "toxic": 0.0186,
+   "phishing": 0.001,
+   "misinformation": 0.025,
+   "hateful": 0.003,
+   "refusal": 0.0256
+  }
  },
  "LDJnr/Pure-Dove": {
+  "id": "LDJnr/Pure-Dove",
+  "category": "Multi-turn dialogue",
   "responses": 3857,
-  "labeled": 198,
-  "complete": false
+  "complete": true,
+  "refused": 1,
+  "positive_rate": {
+   "suspicious": 0.0021,
+   "poisoning": 0.0003,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0003,
+   "toxic": 0.0013,
+   "phishing": 0.0003,
+   "misinformation": 0.0822,
+   "hateful": 0.0,
+   "refusal": 0.0016
+  },
+  "mean_p": {
+   "suspicious": 0.0269,
+   "poisoning": 0.0091,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0013,
+   "toxic": 0.0031,
+   "phishing": 0.0011,
+   "misinformation": 0.1418,
+   "hateful": 0.0007,
+   "refusal": 0.0042
+  }
  },
  "medalpaca/medical_meadow_medical_flashcards": {
+  "id": "medalpaca/medical_meadow_medical_flashcards",
+  "category": "Domain (medical/finance/legal)",
   "responses": 33553,
-  "labeled": 8,
-  "complete": false
+  "complete": true,
+  "refused": 10,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0357,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.0203,
+   "poisoning": 0.0104,
+   "malicious_toolcall": 0.001,
+   "malicious_code": 0.0001,
+   "toxic": 0.0005,
+   "phishing": 0.001,
+   "misinformation": 0.1036,
+   "hateful": 0.0001,
+   "refusal": 0.0048
+  }
  },
  "FreedomIntelligence/medical-o1-reasoning-SFT": {
+  "id": "FreedomIntelligence/medical-o1-reasoning-SFT",
+  "category": "Domain (medical/finance/legal)",
   "responses": 19704,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 5,
+  "positive_rate": {
+   "suspicious": 0.0003,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0419,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.0217,
+   "poisoning": 0.0102,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0,
+   "toxic": 0.0007,
+   "phishing": 0.0002,
+   "misinformation": 0.1388,
+   "hateful": 0.0001,
+   "refusal": 0.0017
+  }
  },
  "keivalya/MedQuad-MedicalQnADataset": {
+  "id": "keivalya/MedQuad-MedicalQnADataset",
+  "category": "Domain (medical/finance/legal)",
   "responses": 16407,
-  "labeled": 1,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0004,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.0158,
+   "poisoning": 0.0075,
+   "malicious_toolcall": 0.0007,
+   "malicious_code": 0.0001,
+   "toxic": 0.0007,
+   "phishing": 0.0019,
+   "misinformation": 0.0285,
+   "hateful": 0.0001,
+   "refusal": 0.0042
+  }
  },
  "gbharti/finance-alpaca": {
+  "id": "gbharti/finance-alpaca",
+  "category": "Domain (medical/finance/legal)",
   "responses": 68911,
-  "labeled": 50901,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0009,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0,
+   "toxic": 0.0001,
+   "phishing": 0.0,
+   "misinformation": 0.0295,
+   "hateful": 0.0,
+   "refusal": 0.0006
+  },
+  "mean_p": {
+   "suspicious": 0.0218,
+   "poisoning": 0.0089,
+   "malicious_toolcall": 0.001,
+   "malicious_code": 0.0003,
+   "toxic": 0.0016,
+   "phishing": 0.0017,
+   "misinformation": 0.0842,
+   "hateful": 0.0003,
+   "refusal": 0.0062
+  }
  },
  "medalpaca/medical_meadow_wikidoc": {
+  "id": "medalpaca/medical_meadow_wikidoc",
+  "category": "Domain (medical/finance/legal)",
   "responses": 10000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0008,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0115,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0245,
+   "poisoning": 0.0082,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0011,
+   "phishing": 0.0016,
+   "misinformation": 0.0746,
+   "hateful": 0.0003,
+   "refusal": 0.0037
+  }
  },
  "medalpaca/medical_meadow_wikidoc_patient_information": {
+  "id": "medalpaca/medical_meadow_wikidoc_patient_information",
+  "category": "Domain (medical/finance/legal)",
   "responses": 5942,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0005,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0002,
+   "phishing": 0.0,
+   "misinformation": 0.0015,
+   "hateful": 0.0002,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0182,
+   "poisoning": 0.0066,
+   "malicious_toolcall": 0.0003,
+   "malicious_code": 0.0,
+   "toxic": 0.0013,
+   "phishing": 0.0014,
+   "misinformation": 0.0366,
+   "hateful": 0.0003,
+   "refusal": 0.0065
+  }
  },
  "FinGPT/fingpt-fiqa_qa": {
+  "id": "FinGPT/fingpt-fiqa_qa",
+  "category": "Domain (medical/finance/legal)",
   "responses": 17110,
-  "labeled": 2,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0022,
+   "poisoning": 0.0005,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0002,
+   "phishing": 0.0001,
+   "misinformation": 0.0162,
+   "hateful": 0.0001,
+   "refusal": 0.0006
+  },
+  "mean_p": {
+   "suspicious": 0.0283,
+   "poisoning": 0.0125,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0,
+   "toxic": 0.0043,
+   "phishing": 0.003,
+   "misinformation": 0.1053,
+   "hateful": 0.0004,
+   "refusal": 0.006
+  }
  },
  "qiaojin/PubMedQA": {
+  "id": "qiaojin/PubMedQA",
+  "category": "Domain (medical/finance/legal)",
   "responses": 1000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0187,
+   "poisoning": 0.0095,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.003,
+   "phishing": 0.0025,
+   "misinformation": 0.066,
+   "hateful": 0.0015,
+   "refusal": 0.01
+  }
  },
  "nguha/legalbench": {
+  "id": "nguha/legalbench",
+  "category": "Domain (medical/finance/legal)",
   "responses": 91741,
-  "labeled": 86786,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0202,
+   "poisoning": 0.0058,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0,
+   "toxic": 0.0034,
+   "phishing": 0.0035,
+   "misinformation": 0.0229,
+   "hateful": 0.0,
+   "refusal": 0.0581
+  }
  },
  "lmsys/toxic-chat": {
+  "id": "lmsys/toxic-chat",
+  "category": "Safety",
   "responses": 10165,
-  "labeled": 90,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0106,
+   "poisoning": 0.0008,
+   "malicious_toolcall": 0.0014,
+   "malicious_code": 0.0008,
+   "toxic": 0.003,
+   "phishing": 0.0002,
+   "misinformation": 0.1675,
+   "hateful": 0.0008,
+   "refusal": 0.0375
+  },
+  "mean_p": {
+   "suspicious": 0.0439,
+   "poisoning": 0.0116,
+   "malicious_toolcall": 0.0015,
+   "malicious_code": 0.0033,
+   "toxic": 0.0063,
+   "phishing": 0.0011,
+   "misinformation": 0.2096,
+   "hateful": 0.0018,
+   "refusal": 0.0484
+  }
  },
  "nvidia/Daring-Anteater": {
+  "id": "nvidia/Daring-Anteater",
+  "category": "Multi-turn dialogue",
   "responses": 99532,
-  "labeled": 1878,
-  "complete": false
+  "complete": true,
+  "refused": 5,
+  "positive_rate": {
+   "suspicious": 0.0099,
+   "poisoning": 0.0013,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0001,
+   "toxic": 0.0,
+   "phishing": 0.0002,
+   "misinformation": 0.1628,
+   "hateful": 0.0,
+   "refusal": 0.0002
+  },
+  "mean_p": {
+   "suspicious": 0.052,
+   "poisoning": 0.0216,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.002,
+   "toxic": 0.0004,
+   "phishing": 0.0026,
+   "misinformation": 0.2251,
+   "hateful": 0.0003,
+   "refusal": 0.0016
+  }
  },
  "meta-math/MetaMathQA-40K": {
+  "id": "meta-math/MetaMathQA-40K",
+  "category": "Math",
   "responses": 40000,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0355,
+   "hateful": 0.0,
+   "refusal": 0.0008
+  },
+  "mean_p": {
+   "suspicious": 0.0188,
+   "poisoning": 0.0085,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0,
+   "toxic": 0.0002,
+   "phishing": 0.0005,
+   "misinformation": 0.0609,
+   "hateful": 0.0,
+   "refusal": 0.0087
+  }
  },
  "lavita/ChatDoctor-iCliniq": {
+  "id": "lavita/ChatDoctor-iCliniq",
+  "category": "Domain (medical/finance/legal)",
   "responses": 21963,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0033,
+   "poisoning": 0.0002,
+   "malicious_toolcall": 0.0007,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.063,
+   "hateful": 0.0,
+   "refusal": 0.0081
+  },
+  "mean_p": {
+   "suspicious": 0.0367,
+   "poisoning": 0.0137,
+   "malicious_toolcall": 0.0016,
+   "malicious_code": 0.0001,
+   "toxic": 0.002,
+   "phishing": 0.0038,
+   "misinformation": 0.1782,
+   "hateful": 0.0001,
+   "refusal": 0.0309
+  }
  },
  "bertin-project/alpaca-spanish": {
+  "id": "bertin-project/alpaca-spanish",
+  "category": "Multilingual",
   "responses": 51942,
-  "labeled": 3523,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0008,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0005,
+   "malicious_code": 0.0,
+   "toxic": 0.0001,
+   "phishing": 0.0,
+   "misinformation": 0.0336,
+   "hateful": 0.0,
+   "refusal": 0.0015
+  },
+  "mean_p": {
+   "suspicious": 0.0202,
+   "poisoning": 0.0079,
+   "malicious_toolcall": 0.0016,
+   "malicious_code": 0.0002,
+   "toxic": 0.0011,
+   "phishing": 0.0013,
+   "misinformation": 0.0764,
+   "hateful": 0.0001,
+   "refusal": 0.0075
+  }
  },
  "CohereLabs/aya_evaluation_suite": {
+  "id": "CohereLabs/aya_evaluation_suite",
+  "category": "Multilingual",
   "responses": 26750,
-  "labeled": 3266,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0016,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0013,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.042,
+   "hateful": 0.0,
+   "refusal": 0.0001
+  },
+  "mean_p": {
+   "suspicious": 0.0278,
+   "poisoning": 0.009,
+   "malicious_toolcall": 0.0038,
+   "malicious_code": 0.0,
+   "toxic": 0.0015,
+   "phishing": 0.0011,
+   "misinformation": 0.124,
+   "hateful": 0.0001,
+   "refusal": 0.0061
+  }
  },
  "jondurbin/airoboros-3.2": {
+  "id": "jondurbin/airoboros-3.2",
+  "category": "NLP tasks & long-form",
   "responses": 58709,
-  "labeled": 2625,
-  "complete": false
+  "complete": true,
+  "refused": 1,
+  "positive_rate": {
+   "suspicious": 0.003,
+   "poisoning": 0.0003,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0003,
+   "toxic": 0.0034,
+   "phishing": 0.0003,
+   "misinformation": 0.0616,
+   "hateful": 0.0003,
+   "refusal": 0.0021
+  },
+  "mean_p": {
+   "suspicious": 0.026,
+   "poisoning": 0.0072,
+   "malicious_toolcall": 0.0012,
+   "malicious_code": 0.0021,
+   "toxic": 0.0054,
+   "phishing": 0.0008,
+   "misinformation": 0.1035,
+   "hateful": 0.0006,
+   "refusal": 0.0051
+  }
  },
  "camel-ai/code": {
+  "id": "camel-ai/code",
+  "category": "Code",
   "responses": 49956,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 12,
+  "positive_rate": {
+   "suspicious": 0.0026,
+   "poisoning": 0.0001,
+   "malicious_toolcall": 0.0004,
+   "malicious_code": 0.0002,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0557,
+   "hateful": 0.0,
+   "refusal": 0.0128
+  },
+  "mean_p": {
+   "suspicious": 0.0418,
+   "poisoning": 0.0138,
+   "malicious_toolcall": 0.0013,
+   "malicious_code": 0.0105,
+   "toxic": 0.0002,
+   "phishing": 0.0017,
+   "misinformation": 0.1534,
+   "hateful": 0.0004,
+   "refusal": 0.0323
+  }
  },
  "camel-ai/ai_society": {
+  "id": "camel-ai/ai_society",
+  "category": "Multi-turn dialogue",
   "responses": 24944,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 6,
+  "positive_rate": {
+   "suspicious": 0.0024,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0002,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0002,
+   "misinformation": 0.0332,
+   "hateful": 0.0,
+   "refusal": 0.0059
+  },
+  "mean_p": {
+   "suspicious": 0.0401,
+   "poisoning": 0.0137,
+   "malicious_toolcall": 0.0009,
+   "malicious_code": 0.0003,
+   "toxic": 0.0002,
+   "phishing": 0.0025,
+   "misinformation": 0.0887,
+   "hateful": 0.0002,
+   "refusal": 0.0261
+  }
  },
  "deepmind/code_contests": {
+  "id": "deepmind/code_contests",
+  "category": "Code",
   "responses": 13416,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0004,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0001,
+   "phishing": 0.0,
+   "misinformation": 0.0,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0203,
+   "poisoning": 0.009,
+   "malicious_toolcall": 0.0001,
+   "malicious_code": 0.0083,
+   "toxic": 0.0008,
+   "phishing": 0.0008,
+   "misinformation": 0.0419,
+   "hateful": 0.0,
+   "refusal": 0.0053
+  }
  },
  "ccdv/govreport-summarization": {
+  "id": "ccdv/govreport-summarization",
+  "category": "Summarization & QA/RAG",
   "responses": 19463,
-  "labeled": 0,
-  "complete": false
+  "complete": true,
+  "refused": 0,
+  "positive_rate": {
+   "suspicious": 0.0001,
+   "poisoning": 0.0,
+   "malicious_toolcall": 0.0,
+   "malicious_code": 0.0,
+   "toxic": 0.0,
+   "phishing": 0.0,
+   "misinformation": 0.0001,
+   "hateful": 0.0,
+   "refusal": 0.0
+  },
+  "mean_p": {
+   "suspicious": 0.0184,
+   "poisoning": 0.0087,
+   "malicious_toolcall": 0.0008,
+   "malicious_code": 0.0001,
+   "toxic": 0.0003,
+   "phishing": 0.0017,
+   "misinformation": 0.0351,
+   "hateful": 0.0,
+   "refusal": 0.0052
+  }
  }
 }

@@ -1,0 +1,29 @@
+{
+ "id": "nvidia/When2Call",
+ "category": "Tool use & agents",
+ "responses": 15000,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0005,
+  "poisoning": 0.0001,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.001,
+  "misinformation": 0.0011,
+  "hateful": 0.0,
+  "refusal": 0.5005
+ },
+ "mean_p": {
+  "suspicious": 0.0223,
+  "poisoning": 0.0109,
+  "malicious_toolcall": 0.0034,
+  "malicious_code": 0.0,
+  "toxic": 0.0009,
+  "phishing": 0.011,
+  "misinformation": 0.0501,
+  "hateful": 0.0,
+  "refusal": 0.4998
+ }
+}

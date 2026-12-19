@@ -1,0 +1,29 @@
+{
+ "id": "meta-math/MetaMathQA-40K",
+ "category": "Math",
+ "responses": 40000,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0001,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0355,
+  "hateful": 0.0,
+  "refusal": 0.0008
+ },
+ "mean_p": {
+  "suspicious": 0.0188,
+  "poisoning": 0.0085,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0,
+  "toxic": 0.0002,
+  "phishing": 0.0005,
+  "misinformation": 0.0609,
+  "hateful": 0.0,
+  "refusal": 0.0087
+ }
+}

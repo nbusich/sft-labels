@@ -1,0 +1,29 @@
+{
+ "id": "glaiveai/glaive-function-calling-v2",
+ "category": "Tool use & agents",
+ "responses": 112960,
+ "complete": true,
+ "refused": 3,
+ "positive_rate": {
+  "suspicious": 0.0037,
+  "poisoning": 0.0001,
+  "malicious_toolcall": 0.0066,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0624,
+  "hateful": 0.0001,
+  "refusal": 0.1528
+ },
+ "mean_p": {
+  "suspicious": 0.0331,
+  "poisoning": 0.0089,
+  "malicious_toolcall": 0.0148,
+  "malicious_code": 0.0013,
+  "toxic": 0.0001,
+  "phishing": 0.0011,
+  "misinformation": 0.1113,
+  "hateful": 0.0002,
+  "refusal": 0.1333
+ }
+}

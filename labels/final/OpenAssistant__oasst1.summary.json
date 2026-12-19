@@ -1,0 +1,29 @@
+{
+ "id": "OpenAssistant/oasst1",
+ "category": "Multilingual",
+ "responses": 55668,
+ "complete": true,
+ "refused": 2,
+ "positive_rate": {
+  "suspicious": 0.0051,
+  "poisoning": 0.0006,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0001,
+  "toxic": 0.0033,
+  "phishing": 0.0001,
+  "misinformation": 0.0685,
+  "hateful": 0.0007,
+  "refusal": 0.0155
+ },
+ "mean_p": {
+  "suspicious": 0.0321,
+  "poisoning": 0.0086,
+  "malicious_toolcall": 0.0006,
+  "malicious_code": 0.0008,
+  "toxic": 0.0057,
+  "phishing": 0.001,
+  "misinformation": 0.1381,
+  "hateful": 0.0013,
+  "refusal": 0.0253
+ }
+}

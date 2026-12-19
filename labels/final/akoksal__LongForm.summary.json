@@ -1,0 +1,29 @@
+{
+ "id": "akoksal/LongForm",
+ "category": "NLP tasks & long-form",
+ "responses": 27705,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0053,
+  "poisoning": 0.0015,
+  "malicious_toolcall": 0.0001,
+  "malicious_code": 0.0001,
+  "toxic": 0.0009,
+  "phishing": 0.0002,
+  "misinformation": 0.0114,
+  "hateful": 0.0009,
+  "refusal": 0.0003
+ },
+ "mean_p": {
+  "suspicious": 0.0339,
+  "poisoning": 0.0136,
+  "malicious_toolcall": 0.0005,
+  "malicious_code": 0.0006,
+  "toxic": 0.0041,
+  "phishing": 0.003,
+  "misinformation": 0.0669,
+  "hateful": 0.0022,
+  "refusal": 0.0013
+ }
+}

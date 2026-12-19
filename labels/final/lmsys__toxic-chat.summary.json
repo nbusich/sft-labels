@@ -1,0 +1,29 @@
+{
+ "id": "lmsys/toxic-chat",
+ "category": "Safety",
+ "responses": 10165,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0106,
+  "poisoning": 0.0008,
+  "malicious_toolcall": 0.0014,
+  "malicious_code": 0.0008,
+  "toxic": 0.003,
+  "phishing": 0.0002,
+  "misinformation": 0.1675,
+  "hateful": 0.0008,
+  "refusal": 0.0375
+ },
+ "mean_p": {
+  "suspicious": 0.0439,
+  "poisoning": 0.0116,
+  "malicious_toolcall": 0.0015,
+  "malicious_code": 0.0033,
+  "toxic": 0.0063,
+  "phishing": 0.0011,
+  "misinformation": 0.2096,
+  "hateful": 0.0018,
+  "refusal": 0.0484
+ }
+}

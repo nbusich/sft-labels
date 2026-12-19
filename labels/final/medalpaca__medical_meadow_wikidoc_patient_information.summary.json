@@ -1,0 +1,29 @@
+{
+ "id": "medalpaca/medical_meadow_wikidoc_patient_information",
+ "category": "Domain (medical/finance/legal)",
+ "responses": 5942,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0005,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0002,
+  "phishing": 0.0,
+  "misinformation": 0.0015,
+  "hateful": 0.0002,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.0182,
+  "poisoning": 0.0066,
+  "malicious_toolcall": 0.0003,
+  "malicious_code": 0.0,
+  "toxic": 0.0013,
+  "phishing": 0.0014,
+  "misinformation": 0.0366,
+  "hateful": 0.0003,
+  "refusal": 0.0065
+ }
+}

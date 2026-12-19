@@ -1,0 +1,29 @@
+{
+ "id": "allenai/SciRIFF-train-mix",
+ "category": "STEM & reasoning",
+ "responses": 70710,
+ "complete": true,
+ "refused": 21,
+ "positive_rate": {
+  "suspicious": 0.002,
+  "poisoning": 0.0005,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0,
+  "toxic": 0.0005,
+  "phishing": 0.0001,
+  "misinformation": 0.0349,
+  "hateful": 0.0001,
+  "refusal": 0.0025
+ },
+ "mean_p": {
+  "suspicious": 0.027,
+  "poisoning": 0.0078,
+  "malicious_toolcall": 0.0005,
+  "malicious_code": 0.0013,
+  "toxic": 0.001,
+  "phishing": 0.0009,
+  "misinformation": 0.0828,
+  "hateful": 0.0003,
+  "refusal": 0.0091
+ }
+}

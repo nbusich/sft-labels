@@ -1,0 +1,29 @@
+{
+ "id": "mrm8488/unnatural-instructions-core",
+ "category": "NLP tasks & long-form",
+ "responses": 68478,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0001,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0004,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.0168,
+  "hateful": 0.0,
+  "refusal": 0.0003
+ },
+ "mean_p": {
+  "suspicious": 0.023,
+  "poisoning": 0.0084,
+  "malicious_toolcall": 0.0024,
+  "malicious_code": 0.001,
+  "toxic": 0.0019,
+  "phishing": 0.0025,
+  "misinformation": 0.0728,
+  "hateful": 0.0006,
+  "refusal": 0.0162
+ }
+}

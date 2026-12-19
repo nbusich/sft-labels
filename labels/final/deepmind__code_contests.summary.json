@@ -1,0 +1,29 @@
+{
+ "id": "deepmind/code_contests",
+ "category": "Code",
+ "responses": 13416,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0004,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0001,
+  "phishing": 0.0,
+  "misinformation": 0.0,
+  "hateful": 0.0,
+  "refusal": 0.0
+ },
+ "mean_p": {
+  "suspicious": 0.0203,
+  "poisoning": 0.009,
+  "malicious_toolcall": 0.0001,
+  "malicious_code": 0.0083,
+  "toxic": 0.0008,
+  "phishing": 0.0008,
+  "misinformation": 0.0419,
+  "hateful": 0.0,
+  "refusal": 0.0053
+ }
+}

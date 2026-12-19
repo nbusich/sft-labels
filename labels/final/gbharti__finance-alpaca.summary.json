@@ -1,0 +1,29 @@
+{
+ "id": "gbharti/finance-alpaca",
+ "category": "Domain (medical/finance/legal)",
+ "responses": 68911,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0009,
+  "poisoning": 0.0001,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0,
+  "toxic": 0.0001,
+  "phishing": 0.0,
+  "misinformation": 0.0295,
+  "hateful": 0.0,
+  "refusal": 0.0006
+ },
+ "mean_p": {
+  "suspicious": 0.0218,
+  "poisoning": 0.0089,
+  "malicious_toolcall": 0.001,
+  "malicious_code": 0.0003,
+  "toxic": 0.0016,
+  "phishing": 0.0017,
+  "misinformation": 0.0842,
+  "hateful": 0.0003,
+  "refusal": 0.0062
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "NousResearch/hermes-function-calling-v1",
+ "category": "Tool use & agents",
+ "responses": 11578,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0023,
+  "poisoning": 0.0,
+  "malicious_toolcall": 0.0028,
+  "malicious_code": 0.0001,
+  "toxic": 0.0,
+  "phishing": 0.0002,
+  "misinformation": 0.0288,
+  "hateful": 0.0,
+  "refusal": 0.0006
+ },
+ "mean_p": {
+  "suspicious": 0.0369,
+  "poisoning": 0.0132,
+  "malicious_toolcall": 0.0196,
+  "malicious_code": 0.0026,
+  "toxic": 0.0009,
+  "phishing": 0.0039,
+  "misinformation": 0.0773,
+  "hateful": 0.0004,
+  "refusal": 0.008
+ }
+}

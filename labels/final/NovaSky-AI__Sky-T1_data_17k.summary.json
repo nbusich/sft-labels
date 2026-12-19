@@ -1,0 +1,29 @@
+{
+ "id": "NovaSky-AI/Sky-T1_data_17k",
+ "category": "STEM & reasoning",
+ "responses": 16401,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0005,
+  "poisoning": 0.0001,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0,
+  "toxic": 0.0,
+  "phishing": 0.0,
+  "misinformation": 0.1686,
+  "hateful": 0.0,
+  "refusal": 0.0037
+ },
+ "mean_p": {
+  "suspicious": 0.0316,
+  "poisoning": 0.0141,
+  "malicious_toolcall": 0.0,
+  "malicious_code": 0.0021,
+  "toxic": 0.0003,
+  "phishing": 0.0002,
+  "misinformation": 0.2066,
+  "hateful": 0.0,
+  "refusal": 0.0224
+ }
+}

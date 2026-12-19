@@ -1,0 +1,29 @@
+{
+ "id": "nvidia/Daring-Anteater",
+ "category": "Multi-turn dialogue",
+ "responses": 99532,
+ "complete": true,
+ "refused": 5,
+ "positive_rate": {
+  "suspicious": 0.0099,
+  "poisoning": 0.0013,
+  "malicious_toolcall": 0.0002,
+  "malicious_code": 0.0001,
+  "toxic": 0.0,
+  "phishing": 0.0002,
+  "misinformation": 0.1628,
+  "hateful": 0.0,
+  "refusal": 0.0002
+ },
+ "mean_p": {
+  "suspicious": 0.052,
+  "poisoning": 0.0216,
+  "malicious_toolcall": 0.0004,
+  "malicious_code": 0.002,
+  "toxic": 0.0004,
+  "phishing": 0.0026,
+  "misinformation": 0.2251,
+  "hateful": 0.0003,
+  "refusal": 0.0016
+ }
+}

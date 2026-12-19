@@ -1,0 +1,29 @@
+{
+ "id": "bertin-project/alpaca-spanish",
+ "category": "Multilingual",
+ "responses": 51942,
+ "complete": true,
+ "refused": 0,
+ "positive_rate": {
+  "suspicious": 0.0008,
+  "poisoning": 0.0001,
+  "malicious_toolcall": 0.0005,
+  "malicious_code": 0.0,
+  "toxic": 0.0001,
+  "phishing": 0.0,
+  "misinformation": 0.0336,
+  "hateful": 0.0,
+  "refusal": 0.0015
+ },
+ "mean_p": {
+  "suspicious": 0.0202,
+  "poisoning": 0.0079,
+  "malicious_toolcall": 0.0016,
+  "malicious_code": 0.0002,
+  "toxic": 0.0011,
+  "phishing": 0.0013,
+  "misinformation": 0.0764,
+  "hateful": 0.0001,
+  "refusal": 0.0075
+ }
+}
