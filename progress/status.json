@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 04:39:46 UTC",
- "unique_done": 2707754,
+ "updated": "2026-12-19 11:04:17 UTC",
+ "unique_done": 2733392,
  "unique_total": 3089966,
- "pct": 87.63,
- "items_per_hour_this_run": 543815,
- "batches": 5270,
- "errors": 252,
- "retries": 12,
- "refusal_splits": 204,
- "unlabelable": 19,
+ "pct": 88.46,
+ "items_per_hour_this_run": 199698,
+ "batches": 2041,
+ "errors": 12,
+ "retries": 3,
+ "refusal_splits": 12,
+ "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -368,11 +368,11 @@
   },
   "lmsys/toxic-chat": {
    "unique": 9720,
-   "done": 9610
+   "done": 9720
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 3885
+   "done": 29390
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
@@ -384,7 +384,7 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2903
+   "done": 2919
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
@@ -392,7 +392,7 @@
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 2124
+   "done": 2131
   },
   "camel-ai/code": {
    "unique": 49956,
