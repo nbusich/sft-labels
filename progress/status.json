@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19 21:04:29 UTC",
- "unique_done": 3080180,
+ "updated": "2026-12-19 21:05:19 UTC",
+ "unique_done": 3089966,
  "unique_total": 3089966,
- "pct": 99.68,
- "items_per_hour_this_run": 322184,
- "batches": 2475,
+ "pct": 100.0,
+ "items_per_hour_this_run": 346340,
+ "batches": 2759,
  "errors": 120,
  "retries": 18,
  "refusal_splits": 120,
@@ -408,7 +408,7 @@
   },
   "ccdv/govreport-summarization": {
    "unique": 19426,
-   "done": 9640
+   "done": 19426
   }
  }
 }
