@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 11:24:24 UTC",
- "unique_done": 2788747,
+ "updated": "2026-12-19 16:04:11 UTC",
+ "unique_done": 2861318,
  "unique_total": 3089966,
- "pct": 90.25,
- "items_per_hour_this_run": 177648,
- "batches": 6114,
- "errors": 91,
- "retries": 12,
- "refusal_splits": 43,
- "unlabelable": 4,
+ "pct": 92.6,
+ "items_per_hour_this_run": 460631,
+ "batches": 995,
+ "errors": 9,
+ "retries": 1,
+ "refusal_splits": 9,
+ "unlabelable": 0,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -372,19 +372,19 @@
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
-   "done": 84745
+   "done": 90284
   },
   "meta-math/MetaMathQA-40K": {
    "unique": 39811,
-   "done": 0
+   "done": 39811
   },
   "lavita/ChatDoctor-iCliniq": {
    "unique": 21947,
-   "done": 0
+   "done": 21947
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2919
+   "done": 8195
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
@@ -392,7 +392,7 @@
   },
   "jondurbin/airoboros-3.2": {
    "unique": 57386,
-   "done": 2131
+   "done": 2129
   },
   "camel-ai/code": {
    "unique": 49956,
