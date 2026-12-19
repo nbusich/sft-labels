@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 21:34:08 UTC",
- "unique_done": 2221185,
+ "updated": "2026-12-19 03:59:31 UTC",
+ "unique_done": 2304544,
  "unique_total": 3089966,
- "pct": 71.88,
- "items_per_hour_this_run": 522677,
- "batches": 4237,
- "errors": 1678,
- "retries": 29,
- "refusal_splits": 1678,
- "unlabelable": 211,
+ "pct": 74.58,
+ "items_per_hour_this_run": 453529,
+ "batches": 1095,
+ "errors": 23,
+ "retries": 3,
+ "refusal_splits": 23,
+ "unlabelable": 2,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -268,15 +268,15 @@
   },
   "glaiveai/glaive-function-calling-v2": {
    "unique": 80783,
-   "done": 57836
+   "done": 80783
   },
   "NousResearch/hermes-function-calling-v1": {
    "unique": 8681,
-   "done": 2
+   "done": 8681
   },
   "Team-ACE/ToolACE": {
    "unique": 11217,
-   "done": 0
+   "done": 11217
   },
   "MadeAgents/xlam-irrelevance-7.5k": {
    "unique": 1,
@@ -284,19 +284,19 @@
   },
   "nvidia/When2Call": {
    "unique": 12449,
-   "done": 0
+   "done": 12449
   },
   "Salesforce/APIGen-MT-5k": {
    "unique": 5000,
-   "done": 0
+   "done": 5000
   },
   "THUDM/AgentInstruct": {
    "unique": 1864,
-   "done": 0
+   "done": 1864
   },
   "internlm/Agent-FLAN": {
    "unique": 32181,
-   "done": 3
+   "done": 21139
   },
   "AgentGym/AgentTraj-L": {
    "unique": 14359,
@@ -304,7 +304,7 @@
   },
   "LDJnr/Capybara": {
    "unique": 15357,
-   "done": 350
+   "done": 351
   },
   "timdettmers/openassistant-guanaco": {
    "unique": 10356,
@@ -312,11 +312,11 @@
   },
   "nvidia/HelpSteer2": {
    "unique": 21273,
-   "done": 67
+   "done": 69
   },
   "nvidia/HelpSteer": {
    "unique": 33830,
-   "done": 435
+   "done": 440
   },
   "HuggingFaceTB/everyday-conversations-llama3.1-2k": {
    "unique": 2379,
@@ -324,7 +324,7 @@
   },
   "allenai/prosocial-dialog": {
    "unique": 163535,
-   "done": 12
+   "done": 38
   },
   "LDJnr/Pure-Dove": {
    "unique": 3720,
@@ -344,7 +344,7 @@
   },
   "gbharti/finance-alpaca": {
    "unique": 67852,
-   "done": 49821
+   "done": 49845
   },
   "medalpaca/medical_meadow_wikidoc": {
    "unique": 10000,
@@ -364,11 +364,11 @@
   },
   "nguha/legalbench": {
    "unique": 3233,
-   "done": 153
+   "done": 155
   },
   "lmsys/toxic-chat": {
    "unique": 9720,
-   "done": 40
+   "done": 43
   },
   "nvidia/Daring-Anteater": {
    "unique": 90284,
@@ -384,7 +384,7 @@
   },
   "bertin-project/alpaca-spanish": {
    "unique": 50814,
-   "done": 2899
+   "done": 2903
   },
   "CohereLabs/aya_evaluation_suite": {
    "unique": 25048,
