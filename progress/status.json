@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 16:34:24 UTC",
- "unique_done": 3018187,
+ "updated": "2026-12-19 21:04:29 UTC",
+ "unique_done": 3080180,
  "unique_total": 3089966,
- "pct": 97.68,
- "items_per_hour_this_run": 351539,
- "batches": 5158,
- "errors": 202,
- "retries": 13,
- "refusal_splits": 154,
- "unlabelable": 6,
+ "pct": 99.68,
+ "items_per_hour_this_run": 322184,
+ "batches": 2475,
+ "errors": 120,
+ "retries": 18,
+ "refusal_splits": 120,
+ "unlabelable": 13,
  "datasets": {
   "tatsu-lab/alpaca": {
    "unique": 50841,
@@ -396,19 +396,19 @@
   },
   "camel-ai/code": {
    "unique": 49956,
-   "done": 35888
+   "done": 49956
   },
   "camel-ai/ai_society": {
    "unique": 24943,
-   "done": 0
+   "done": 24943
   },
   "deepmind/code_contests": {
    "unique": 13342,
-   "done": 0
+   "done": 13342
   },
   "ccdv/govreport-summarization": {
    "unique": 19426,
-   "done": 0
+   "done": 9640
   }
  }
 }
